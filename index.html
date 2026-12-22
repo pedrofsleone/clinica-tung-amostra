@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clínica Tung · amostra da página, versão 6</title>
+<meta name="description" content="Acupuntura médica e Acupuntura Tung com o Dr. Nelson Bellotto Junior, médico há 35 anos. Atendimento com hora marcada na Barra da Tijuca. Agende pelo WhatsApp.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#F4EEDE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&text=%E9%9D%88%E9%AA%A8%E5%A4%A7%E7%99%BD%E8%82%A9%E4%B8%AD%E6%9C%9B%E8%81%9E%E5%95%8F%E5%88%87%E4%BA%94%E8%99%8E%C2%B7&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/paisagem.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 70 70'%3E%3Crect x='-6' y='-6' width='70' height='70' rx='8' fill='%23C9622B'/%3E%3Cpath fill='%23F4EEDE' d='M0 0H58V6H56V2H33V54H38V56H20V54H25V2H2V6H0Z'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+@property --giro { syntax: '<angle>'; inherits: false; initial-value: 385deg; }
+
+:root {
+  /* cores da clínica: papel creme, tinta verde-oliva escura, laranja do logo */
+  --papel: #F4EEDE;
+  --tinta: #212815;
+  --tinta-media: #49503E;
+  --fio: rgba(33, 40, 21, 0.16);
+  --laranja: #C9622B;
+  --laranja-texto: #A04300;
+  --laranja-claro: #EA9D60;
+  --papel-medio: #D5D1C3;
+  --titulo: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --texto: "Albert Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --margem: clamp(1.4rem, 6vw, 3.5rem);
+  --suave: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { overflow-x: hidden; overflow-x: clip; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  overflow-x: hidden; overflow-x: clip;   /* nada pode alargar a página: garças, carpas e galeria passam da borda */
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: var(--texto);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--laranja); outline-offset: 3px; }
+
+/* ---------- topo ---------- */
+.topo {
+  position: absolute; inset: 0 0 auto 0; z-index: 5;
+  padding: 1.15rem var(--margem) 0;
+}
+.marca {
+  display: inline-flex; align-items: center; gap: 0.7rem; min-height: 2.75rem;
+  text-decoration: none;
+  font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
+}
+.logo { width: 1.75rem; height: 1.75rem; flex: none; }
+.logo-t { fill: var(--laranja); }
+.logo-barras { fill: var(--tinta); }
+.marca small { display: block; font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.17em; color: var(--tinta-media); margin-top: 0.1rem; }
+
+/* ---------- 1. abertura ---------- */
+.abertura {
+  position: relative;
+  overflow: clip;
+  padding: 0 var(--margem);
+}
+/* névoa de papel no pé da primeira tela: a pintura desce um pouco com a rolagem e não pode aparecer cortada */
+.abertura::after {
+  content: ""; position: absolute; z-index: 3; left: 0; right: 0; bottom: -2px; height: calc(7rem + 2px);
+  background: linear-gradient(to bottom, transparent, var(--papel) 80%);
+  pointer-events: none;
+}
+.galho {
+  position: absolute; z-index: 1;
+  top: -1.5rem; right: -1.4rem;
+  width: min(35vw, 18rem);
+  pointer-events: none;
+  will-change: transform;
+}
+.galho img { width: 100%; height: auto; transform-origin: 100% 0; }
+
+.texto {
+  position: relative; z-index: 3;
+  padding-top: clamp(7rem, 29vw, 9rem);
+  max-width: 31rem;
+}
+.sobre {
+  margin: 0 0 0.9rem;
+  font-size: 0.875rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--tinta-media);
+}
+h1 {
+  margin: 0;
+  font-family: var(--titulo);
+  font-weight: 500;
+  font-size: clamp(2.2rem, 9.2vw, 3.1rem);
+  line-height: 1.08;
+  letter-spacing: -0.012em;
+}
+h1 span { display: block; }
+h1 em { font-style: italic; color: var(--laranja-texto); }
+.apoio {
+  margin: 1.15rem 0 0;
+  max-width: 27rem;
+  font-size: 0.98rem; line-height: 1.62;
+  color: var(--tinta-media);
+  text-wrap: pretty;
+}
+.acao { margin-top: 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.2rem; }
+.botao {
+  display: inline-flex; align-items: center; gap: 0.85rem;
+  min-height: 3.35rem; padding: 0 1.5rem 0 1.6rem;
+  background: var(--tinta); color: var(--papel);
+  border-radius: 2px;
+  font-weight: 500; font-size: 0.97rem; letter-spacing: 0.01em;
+  text-decoration: none;
+  transition: background-color 0.35s var(--suave), transform 0.35s var(--suave);
+}
+.botao svg { width: 1.05rem; height: 1.05rem; flex: none; transition: transform 0.35s var(--suave); }
+@media (hover: hover) { .botao:hover { background: var(--laranja-texto); } .botao:hover svg { transform: translateX(4px); } }
+.botao:active { transform: scale(0.985); }
+.resposta { margin: 0; font-size: 0.9375rem; color: var(--tinta-media); }
+
+.cena {
+  position: relative; z-index: 2;
+  margin-top: 0.9rem;
+  padding-bottom: calc(100vw * 0.745);
+}
+.pintura {
+  position: absolute; z-index: 0;
+  left: calc(var(--margem) * -1); bottom: 0;
+  width: 100vw; aspect-ratio: 9 / 16;
+  will-change: transform;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20%, #000 80%, transparent 99%);
+          mask-image: linear-gradient(to bottom, transparent 0, #000 20%, #000 80%, transparent 99%);
+}
+.pintura img { width: 100%; height: 100%; object-fit: cover; }
+.aro {
+  position: relative; z-index: 1;
+  width: min(80vw, 20.5rem);
+  margin: 0 auto;
+  will-change: transform;
+}
+.aro-quadro { position: relative; aspect-ratio: 640 / 626; }
+.retrato {
+  position: absolute; left: 50.3%; top: 51%;
+  width: 75%; aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%; overflow: hidden;
+  background: var(--papel); isolation: isolate;   /* o branco do fundo da foto vira papel */
+  -webkit-mask-image: radial-gradient(circle closest-side, #000 91%, transparent 100%);
+          mask-image: radial-gradient(circle closest-side, #000 91%, transparent 100%);
+}
+.retrato img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
+.enso, .aro-pintado {
+  -webkit-mask-image: conic-gradient(from 186deg at 50% 51%, #000 calc(var(--giro) - 22deg), transparent calc(var(--giro) + 5deg));
+          mask-image: conic-gradient(from 186deg at 50% 51%, #000 calc(var(--giro) - 22deg), transparent calc(var(--giro) + 5deg));
+}
+.enso { position: absolute; inset: 0; width: 100%; height: 100%; }
+.enso.feito, .aro-pintado.feito { -webkit-mask-image: none; mask-image: none; }
+.aro figcaption {
+  margin-top: 0.9rem; text-align: center;
+  font-size: 0.875rem; letter-spacing: 0.04em; color: var(--tinta-media);
+  text-shadow: 0 0 0.5rem var(--papel), 0 0 0.5rem var(--papel);
+}
+.aro figcaption b {
+  display: block; margin-bottom: 0.15rem;
+  font-family: var(--titulo); font-weight: 600; font-size: 1.3rem; letter-spacing: 0; color: var(--tinta);
+}
+/* as três credenciais do roteiro: só aparecem no telefone, quando a rolagem leva o retrato ao centro */
+.credenciais { display: none; list-style: none; margin: 0.9rem 0 0; padding: 0; text-align: center; font-size: 0.88rem; line-height: 1.6rem; color: var(--tinta); text-shadow: 0 0 0.3rem var(--papel), 0 0 0.6rem var(--papel), 0 0 1rem var(--papel), 0 0 1rem var(--papel); }
+.credenciais li::before { content: ""; display: inline-block; width: 0.32rem; height: 0.32rem; margin-right: 0.55rem; border-radius: 50%; background: var(--laranja); vertical-align: middle; }
+.palco { display: contents; }
+.nevoa, .garca-palco { display: none; }
+html:not(.js) .q-painel { grid-template-rows: 1fr; }
+html:not(.js) .q-dentro { visibility: visible; }
+html:not(.js) .q-dentro * { opacity: 1 !important; transform: none !important; }
+@media (max-width: 370px) { .credenciais li { white-space: nowrap; font-size: 0.8rem; } .sobre { letter-spacing: 0.04em; } }
+
+/* ---------- peças comuns aos blocos ---------- */
+.bloco { position: relative; padding: clamp(4.6rem, 17vw, 8.5rem) var(--margem); }
+.miolo { position: relative; z-index: 1; max-width: 70rem; margin-inline: auto; }
+h2 {
+  margin: 0;
+  font-family: var(--titulo); font-weight: 500;
+  font-size: clamp(1.95rem, 7.6vw, 2.9rem);
+  line-height: 1.1; letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h2 em { font-style: italic; color: var(--laranja-texto); }
+h3 { margin: 0; font-family: var(--titulo); font-weight: 600; font-size: 1.42rem; line-height: 1.2; }
+.lide { margin: 1.3rem 0 0; max-width: 30rem; color: var(--tinta-media); text-wrap: pretty; }
+.elo { padding-block: 0.7rem; color: var(--tinta); font-weight: 500; text-decoration: underline; text-decoration-color: var(--laranja); text-decoration-thickness: 1px; text-underline-offset: 0.28em; }
+@media (hover: hover) { .elo:hover { color: var(--laranja-texto); } }
+.confirmar { font-size: 0.92em; color: var(--tinta-media); white-space: nowrap; }
+.enfeite { position: absolute; pointer-events: none; }
+
+/* foto pintada a pincel: a borda da foto é a borda de uma pincelada de nanquim */
+.pincel {
+  position: relative; margin: 0;
+  -webkit-mask: var(--mancha) center / 100% 100% no-repeat;
+          mask: var(--mancha) center / 100% 100% no-repeat;
+}
+.pincel img { width: 100%; height: auto; }
+.mancha-a { --mancha: url(img/mancha-a.webp); }
+.mancha-b { --mancha: url(img/mancha-b.webp); }
+.mancha-c { --mancha: url(img/mancha-c.webp); }
+
+/* selo: o logo da clínica como o carimbo do pintor */
+.selo {
+  position: absolute; z-index: 3;
+  display: grid; place-items: center;
+  width: 2.5rem; height: 2.5rem;
+  background: var(--laranja); border-radius: 3px;
+  transform: rotate(-4deg);
+  box-shadow: 0 0.35rem 0.9rem -0.35rem rgba(19, 24, 9, 0.55);
+}
+.selo svg { width: 62%; height: 62%; }
+.selo path, .selo rect { fill: var(--papel); }
+
+/* ---------- 2. queixas ---------- */
+.queixas { padding-top: clamp(3.4rem, 12vw, 6rem); padding-bottom: clamp(2.8rem, 11vw, 8.5rem); }
+@media (max-width: 899.98px) { .queixas::before { content: ""; position: absolute; z-index: 3; left: 0; right: 0; top: -3px; height: 6px; background: var(--papel); pointer-events: none; } }
+.garcas { left: 0; right: 0; top: -5rem; height: 9rem; z-index: 4; }
+.garca { position: absolute; left: 0; width: clamp(4.4rem, 21vw, 7.6rem); }
+/* a garça é uma tira de seis desenhos (das asas no alto até as asas embaixo); o script passa os quadros para ela bater as asas.
+   As posições abaixo são as de quando nada se mexe (sem script, ou para quem pediu menos movimento). */
+.ave { aspect-ratio: 300 / 281; pointer-events: none; will-change: transform; }
+.garcas .ave, .lago .ave { left: 0; }   /* todas partem do mesmo ponto: quem as espalha é o script, em formação */
+.ave i { position: absolute; inset: 0; background: url(img/garca-voo.webp) 40% 0 / 600% 100% no-repeat; }
+.ave i + i { opacity: 0; }
+.garcas .g1 { top: 8%; transform: translate(10vw, 0); }
+.garcas .g2 { top: 34%; transform: translate(44vw, 0) scale(0.84); }
+.garcas .g3 { top: 2%; transform: translate(72vw, 0) scale(0.68); }
+.g1 { left: 6%; top: 46%; }
+.g2 { left: 34%; top: 18%; width: clamp(4rem, 19vw, 7.4rem); }
+.g3 { left: 63%; top: 0; }
+.queixas-topo { display: grid; grid-template-columns: 1fr 24%; column-gap: 0.9rem; align-items: end; }
+.vin { display: block; height: auto; }
+.vin-lotus { width: 100%; margin-bottom: 0.2rem; }
+.queixas-lista { list-style: none; margin: 1.7rem 0 0; padding: 0; }
+.q { scroll-margin-top: 1.2rem; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 1rem; border-top: 1px solid var(--fio); }
+.q:last-child { border-bottom: 1px solid var(--fio); }
+.q h3 { font-size: 1.5rem; font-weight: 500; }
+.q-abre {
+  display: block; width: 100%; padding: 1rem 0 1.05rem; text-align: left;
+  font: inherit; color: inherit; background: none; border: 0; cursor: pointer;
+  -webkit-tap-highlight-color: transparent; transition: color 0.35s var(--suave);
+}
+.q-mais {
+  display: flex; align-items: center; gap: 0.5rem; margin-top: 0.2rem;
+  font-family: var(--texto); font-size: 0.9375rem; font-weight: 500; letter-spacing: 0.02em; color: var(--laranja-texto);
+}
+.q-mais::after {
+  content: ""; flex: none; width: 0.6rem; height: 0.6rem;
+  background:
+    linear-gradient(currentColor 0 0) center / 100% 1.5px no-repeat,
+    linear-gradient(currentColor 0 0) center / 1.5px 100% no-repeat;
+  transition: transform 0.45s var(--suave);
+}
+.aberta .q-mais::after { transform: rotate(135deg); }
+.queixa-ir {
+  display: flex; align-items: center; gap: 0.42rem; height: 2.75rem; padding: 0 0.95rem 0 0.8rem;
+  border: 1px solid var(--fio); border-radius: 999px;
+  font-size: 0.9375rem; font-weight: 500; letter-spacing: 0.02em; white-space: nowrap; text-decoration: none; color: var(--laranja-texto);
+  transition: background-color 0.35s var(--suave), color 0.35s var(--suave), transform 0.35s var(--suave);
+}
+.queixa-ir svg { flex: none; width: 1.05rem; height: 1.05rem; }
+@media (hover: hover) { .q-abre:hover { color: var(--laranja-texto); } .queixa-ir:hover { background: var(--laranja-texto); color: var(--papel); transform: scale(1.03); } }
+.queixa-ir:active { background: var(--laranja-texto); color: var(--papel); transform: scale(0.96); }
+/* o painel abre por altura (0fr -> 1fr), sem medir nada por script */
+.q-painel { grid-column: 1 / -1; display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.56s cubic-bezier(0.45, 0, 0.55, 1); }
+.aberta .q-painel { grid-template-rows: 1fr; transition: grid-template-rows 0.7s var(--suave); }
+.q.seco .q-painel, .q.seco .q-dentro, .q.seco .q-dentro * { transition: none !important; animation: none !important; }
+.q.troca .q-painel { transition: grid-template-rows 0.78s cubic-bezier(0.45, 0, 0.55, 1); }   /* na troca de queixa, a de cima fecha na mesma curva da rolagem */
+.experiencia { touch-action: manipulation; }   /* toques seguidos na água não viram zoom no iPhone */
+.q-dentro { min-height: 0; overflow: hidden; visibility: hidden; transition: visibility 0s linear 0.56s; }
+.q.troca .q-dentro { transition: visibility 0s linear 0.78s; }
+.aberta .q-dentro { visibility: visible; transition: visibility 0s; }
+.q-letras {
+  margin: 0.3rem 0 0;
+  font-family: "Yuji Syuku", "Songti TC", "Noto Serif TC", "Noto Serif CJK TC", "Source Han Serif TC", "PMingLiU", "Hiragino Mincho ProN", serif;
+  font-size: clamp(1.75rem, 8vw, 2.4rem); font-weight: 400; line-height: 1.2; letter-spacing: 0.06em; color: var(--tinta);
+}
+.q-leitura { margin: 0.25rem 0 0; font-family: var(--titulo); font-style: italic; font-weight: 500; font-size: 1.12rem; color: var(--laranja-texto); }
+/* o desenho mostra onde fica o ponto; as marcas laranja são postas pela página (posição a validar pelo Dr. Nelson) */
+.q-fig { position: relative; float: right; width: 43%; margin: 0.3rem 0 0.5rem 1rem; }
+.q-fig img { display: block; width: 100%; height: auto; }
+.q-fig.alta { width: 35%; margin-right: 0.6rem; }
+.q-fig.larga { float: none; width: min(84%, 19rem); margin: 1rem auto 0.3rem; }
+@media (max-height: 690px) and (max-width: 899.98px) { .q-fig.larga { width: min(58%, 13rem); margin-top: 0.6rem; } .q-fig.alta { width: 25%; } .q-letras { font-size: 1.6rem; } .q-texto { padding-top: 0.7rem; } }
+.q-pt { position: absolute; left: var(--x); top: var(--y); width: 0.62rem; height: 0.62rem; margin: -0.31rem; border-radius: 50%; background: var(--laranja); box-shadow: 0 0 0 2px rgba(244, 238, 222, 0.9); }
+.q-pt.p { width: 0.42rem; height: 0.42rem; margin: -0.21rem; box-shadow: 0 0 0 1.5px rgba(244, 238, 222, 0.9); }
+.q-pt::after { content: ""; position: absolute; inset: -0.5rem; border: 1px solid var(--laranja); border-radius: 50%; opacity: 0; }
+.q-pt.p::after { inset: -0.34rem; }
+.q-pontas { display: grid; gap: 0.6rem; margin: 0.95rem 0 0; }
+.q-fig.larga ~ .q-pontas { display: flex; justify-content: space-between; gap: 1rem; margin-top: 0.5rem; }
+.q-fig.larga ~ .q-pontas div:last-child { text-align: right; }
+.q-pontas dt { font-size: 0.9375rem; letter-spacing: 0.06em; color: var(--tinta-media); }
+.q-pontas dd { margin: 0.1rem 0 0; font-family: var(--titulo); font-weight: 600; font-size: 1.12rem; line-height: 1.2; }
+.q-texto { clear: both; margin: 0; padding-top: 1rem; margin-bottom: 0.3rem; color: var(--tinta-media); font-size: 1rem; text-wrap: pretty; }
+.q-dentro .elo { display: flex; align-items: center; justify-content: center; min-height: 3rem; margin: 0.85rem 0 calc(1rem + var(--ar, 0px)); padding: 0 0.6rem; text-align: center; background: var(--laranja-texto); color: var(--papel); border-radius: 2px; font-size: 0.95rem; letter-spacing: 0.01em; text-decoration: none; }
+@media (min-width: 900px) { .q-dentro .elo { width: fit-content; padding: 0 1.7rem; } }
+@media (max-width: 349px) { .q-dentro .elo { font-size: 0.85rem; } }
+@media (hover: hover) { .q-dentro .elo:hover { color: var(--papel); background: var(--tinta); } }
+.fora-da-lista { margin: 1.5rem 0 0; font-size: 0.95rem; color: var(--tinta-media); }
+
+/* ---------- 3. quem atende ---------- */
+.medico { padding-top: clamp(1.5rem, 6vw, 4rem); }
+.colagem { position: relative; padding-bottom: 4.6rem; }
+.foto-nelson { width: 90%; }
+.cartao-atlas {
+  position: absolute; z-index: 2; right: -0.3rem; bottom: 0;
+  width: 55%; margin: 0; padding: 0.42rem 0.42rem 0.55rem;
+  background: #FAF7EE;
+  box-shadow: 0 1.3rem 2.2rem -1.1rem rgba(19, 24, 9, 0.5);
+  transform: rotate(2.4deg);
+}
+.cartao-atlas img { width: 100%; height: auto; }
+.cartao-atlas figcaption { margin-top: 0.45rem; font-size: 0.875rem; line-height: 1.35; color: var(--tinta-media); }
+.colagem .selo { left: 1.1rem; bottom: 6.4rem; }
+.medico-texto { margin-top: 2.6rem; }
+.chamada { margin: 0 0 0.45rem; font-family: var(--titulo); font-style: italic; font-weight: 500; font-size: 1.22rem; color: var(--laranja-texto); }
+.registro { margin: 0.65rem 0 0; font-size: 0.9375rem; letter-spacing: 0.06em; color: var(--tinta-media); }
+.formacao { list-style: none; display: grid; gap: 1.15rem; margin: 1.9rem 0 0; padding: 0; }
+.formacao li { display: grid; grid-template-columns: 3.7rem 1fr; column-gap: 1.1rem; align-items: center; }
+.formacao .vin { width: 100%; }
+.formacao .vin[src*="vin-livro"] { -webkit-mask-image: linear-gradient(to right, #000 76%, transparent 99%); mask-image: linear-gradient(to right, #000 76%, transparent 99%); }
+.formacao h4 { margin: 0; font-family: var(--titulo); font-weight: 600; font-size: 1.24rem; line-height: 1.2; text-wrap: balance; }
+.formacao p { margin: 0; font-size: 0.95rem; line-height: 1.5; color: var(--tinta-media); text-wrap: pretty; }
+/* no telefone os detalhes de cada item abrem por um botão só (altura 0fr -> 1fr); sem script, ficam abertos */
+.f-mais { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.65s var(--suave); }
+.f-mais p { min-height: 0; overflow: hidden; visibility: hidden; transition: visibility 0s linear 0.65s; }
+.f-mais p::before { content: ""; display: block; height: 0.3rem; }
+.formacao.aberta .f-mais, html:not(.js) .f-mais { grid-template-rows: 1fr; }
+.formacao.aberta .f-mais p, html:not(.js) .f-mais p { visibility: visible; transition: visibility 0s; }
+.f-abre { display: none; }
+.js .f-abre {
+  display: inline-flex; align-items: center; gap: 0.55rem; min-height: 2.75rem; margin-top: 0.8rem; padding: 0;
+  font-family: var(--texto); font-size: 0.9375rem; font-weight: 500; letter-spacing: 0.02em; color: var(--laranja-texto);
+  background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.f-abre::after {
+  content: ""; flex: none; width: 0.6rem; height: 0.6rem;
+  background: linear-gradient(currentColor 0 0) center / 100% 1.5px no-repeat, linear-gradient(currentColor 0 0) center / 1.5px 100% no-repeat;
+  transition: transform 0.45s var(--suave);
+}
+.f-abre[aria-expanded="true"]::after { transform: rotate(135deg); }
+@media (min-width: 900px) { .f-mais { grid-template-rows: 1fr; } .f-mais p { visibility: visible; } .js .f-abre { display: none; } }
+.tung-foto { float: right; width: 41%; margin: 0.2rem -0.4rem 0.5rem 1rem; shape-outside: inset(0 0 0 0 round 30%); }
+.tung-texto::after { content: ""; display: block; clear: both; }
+.tung { margin-top: clamp(3.4rem, 12vw, 6rem); }
+.destaque {
+  margin: 0;
+  font-family: var(--titulo); font-style: italic; font-weight: 500;
+  font-size: clamp(1.62rem, 6.4vw, 2.5rem); line-height: 1.2;
+  text-wrap: balance;
+}
+.tung h3 { margin-top: 2.4rem; }
+.tung-texto p { margin: 0.7rem 0 0; max-width: 31rem; color: var(--tinta-media); text-wrap: pretty; }
+.tung .botao { margin-top: 1.6rem; clear: both; }
+
+/* ---------- 4. a experiência: o lago à noite ---------- */
+.experiencia {
+  background: var(--tinta); color: var(--papel);
+  padding-inline: 0; padding-top: clamp(8.4rem, 37vw, 11rem); padding-bottom: clamp(4rem, 14vw, 7rem);
+  margin-top: clamp(5rem, 24vw, 11rem);
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+/* a borda de cima do bloco escuro é uma serra pintada a nanquim, não uma linha reta */
+.serra {
+  left: 0; right: 0; bottom: calc(100% - 8px); height: calc(clamp(5rem, 26vw, 15rem) + 8px);
+  background: var(--tinta);
+  -webkit-mask: url(img/serra.webp) center bottom / 100% 100% no-repeat;
+          mask: url(img/serra.webp) center bottom / 100% 100% no-repeat;
+}
+/* o pé do bloco escuro é a mesma serra, refletida na água */
+.serra-pe {
+  left: 0; right: 0; top: calc(100% - 8px); height: calc(clamp(3rem, 15vw, 9rem) + 8px);
+  background: var(--tinta); transform: scale(-1, -1);
+  -webkit-mask: url(img/serra.webp) center bottom / 100% 100% no-repeat;
+          mask: url(img/serra.webp) center bottom / 100% 100% no-repeat;
+}
+/* a água: uma tela por cima do lago, onde o script desenha os anéis de cada toque (ver "a água" no script) */
+.agua {
+  left: 0; top: 0; width: 100%; height: 12rem; z-index: 0;   /* a altura certa vem do script: só a faixa de água livre */
+  -webkit-mask-image: linear-gradient(to bottom, transparent var(--mt, 0px), #000 calc(var(--mt, 0px) + 22px), #000 calc(100% - 44px), transparent calc(100% - 4px));
+  mask-image: linear-gradient(to bottom, transparent var(--mt, 0px), #000 calc(var(--mt, 0px) + 22px), #000 calc(100% - 44px), transparent calc(100% - 4px));
+  opacity: 0.84;
+  background: radial-gradient(ellipse 75% 70% at 20% 12%, rgba(244, 238, 222, 0.05), rgba(244, 238, 222, 0) 72%);   /* água parada: um resto de luz, do lado de onde ela vem */
+}
+.agua-cima { opacity: 0.32; background: none; }   /* a mesma onda, desenhada de novo por cima das carpas: a crista passa sobre o peixe */
+/* convite discreto: some no primeiro toque */
+.dica-lago {
+  position: absolute; z-index: 0; left: 0; right: 0; top: clamp(0.9rem, 4.5vw, 2rem); margin: 0; line-height: 1.2;
+  text-align: center; font-family: var(--titulo); font-style: italic; font-size: 1.08rem; color: var(--papel-medio);
+  opacity: 0.8; pointer-events: none; transition: opacity 0.5s;
+}
+.dica-lago.foi { opacity: 0; transition-duration: 0.8s; }
+@media (max-width: 899.98px) { .dica-lago { left: auto; right: var(--margem); width: max-content; text-align: right; } }
+.experiencia .miolo { position: relative; z-index: 1; padding-inline: var(--margem); max-width: calc(70rem + 2 * var(--margem)); }   /* o texto fica por cima da água: a carpa passa por baixo */
+.experiencia h2 em { color: var(--laranja-claro); }
+.exp-texto { margin-top: 1.4rem; max-width: 31rem; color: var(--papel-medio); text-wrap: pretty; }
+.exp-texto p { margin: 0 0 1rem; }
+/* as carpas são desenhadas pelo script numa telinha (canvas): o corpo ondula da cabeça à cauda enquanto elas nadam */
+.carpa { z-index: 0; left: 0; top: 0; width: 0; height: 0; opacity: 0.97; will-change: transform; }
+.carpa-parada { z-index: 0; left: 54%; top: 2.4rem; width: min(31vw, 11rem); height: auto; opacity: 0.97; transform: rotate(-7deg); }
+.carpa-parada + .carpa-parada { left: 8%; top: 5.4rem; width: min(26vw, 9.4rem); transform: rotate(188deg); }
+.passeio { position: relative; margin-top: 1.6rem; }
+.faixa {
+  position: relative; z-index: 1;
+  display: flex; align-items: flex-start; gap: 2.1rem;
+  padding: 0.6rem calc(var(--margem) + 0.3rem);
+  overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scroll-padding-inline: var(--margem);
+  scrollbar-width: none;
+}
+.faixa::-webkit-scrollbar { display: none; }
+/* cada foto é um rolo de pendurar: papel creme, foto colada, duas varetas */
+.faixa figure {
+  position: relative; flex: none; margin: 0; padding: 1.25rem 0.5rem 0; scroll-snap-align: start;
+  background: var(--papel); color: var(--tinta);
+  box-shadow: 0 1.6rem 2.2rem -1.4rem rgba(0, 0, 0, 0.7);
+}
+.faixa figure::before, .faixa figure::after {
+  content: ""; position: absolute; left: -0.45rem; right: -0.45rem; height: 0.34rem;
+  border-radius: 0.17rem; background: var(--laranja);
+}
+.faixa figure::before { top: -0.12rem; }
+.faixa figure::after { bottom: -0.12rem; }
+.quadro { height: clamp(15rem, 72vw, 20rem); overflow: hidden; background: #323827; }
+.quadro img { height: 100%; width: auto; max-width: none; }
+.quadro img[src*="poltrona"], .tung-foto img { filter: saturate(0.8); }   /* o azul da poltrona pesa menos ao lado das cores da clínica */
+.faixa figcaption { padding: 0.7rem 0.2rem 1rem; text-align: center; font-family: var(--titulo); font-style: italic; font-weight: 500; font-size: 1.15rem; line-height: 1.2; }
+.frase {
+  flex: none; align-self: center; scroll-snap-align: start;
+  width: min(78vw, 30rem); margin: 0; padding: 0 0.6rem 2rem 1.2rem;
+  font-family: var(--titulo); font-style: italic; font-weight: 500;
+  font-size: clamp(1.7rem, 6.8vw, 2.7rem); line-height: 1.18;
+  text-wrap: balance;
+}
+/* o botão de arrastar: uma linha fina com um botão laranja que a pessoa puxa com o dedo */
+.arrasta { display: none; position: relative; z-index: 1; margin: 1.5rem var(--margem) 0; }
+.js .arrasta { display: block; }
+.js .arrasta[hidden] { display: none; }
+.puxador { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 3.2rem; margin: 0; background: none; cursor: grab; touch-action: pan-y; }
+.puxador:active { cursor: grabbing; }
+.puxador::-webkit-slider-runnable-track { height: 1px; background: rgba(244, 238, 222, 0.3); }
+.puxador::-moz-range-track { height: 1px; background: rgba(244, 238, 222, 0.3); }
+.puxador::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 3.1rem; height: 3.1rem; margin-top: -1.55rem; border: 0; border-radius: 50%;
+  background: var(--laranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F4EEDE' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.5 8 6 12l3.5 4M14.5 8l3.5 4-3.5 4'/%3E%3C/svg%3E") center / 1.5rem no-repeat;
+  box-shadow: 0 0.5rem 1.2rem -0.4rem rgba(0, 0, 0, 0.7);
+}
+.puxador::-moz-range-thumb {
+  width: 3.1rem; height: 3.1rem; border: 0; border-radius: 50%;
+  background: var(--laranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F4EEDE' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.5 8 6 12l3.5 4M14.5 8l3.5 4-3.5 4'/%3E%3C/svg%3E") center / 1.5rem no-repeat;
+  box-shadow: 0 0.5rem 1.2rem -0.4rem rgba(0, 0, 0, 0.7);
+}
+.puxador:focus-visible { outline: 1px solid var(--laranja-claro); outline-offset: 4px; }
+.arrasta-dica {
+  position: absolute; left: 3.9rem; top: 50%; transform: translateY(-135%);
+  font-family: var(--titulo); font-style: italic; font-size: 1.05rem; color: var(--papel-medio);
+  pointer-events: none; transition: opacity 0.6s;
+}
+.arrasta.usado .arrasta-dica { opacity: 0; }
+.faixa.puxando { scroll-snap-type: none; }
+
+/* ---------- 5. a primeira vez: o caminho de pedras ---------- */
+.primeira { padding-top: clamp(5.8rem, 22vw, 12rem); }
+.primeira h2 { max-width: 60%; }
+.bambu { z-index: 2; top: 3.6rem; right: -0.6rem; width: min(40vw, 11.5rem); -webkit-mask-image: linear-gradient(to bottom, transparent 1%, #000 17%); mask-image: linear-gradient(to bottom, transparent 1%, #000 17%); }   /* o alto do bambu se desfaz no papel */
+.bambu img { width: 100%; height: auto; transform: scaleX(-1); transform-origin: 50% 100%; }
+.foto-consulta { position: relative; width: 86%; margin-top: 2.2rem; }
+@media (max-width: 899.98px) { .foto-consulta img { aspect-ratio: 1 / 1.04; object-fit: cover; object-position: 50% 28%; } }
+.com-selo { position: relative; }
+.com-selo .selo { right: 9%; bottom: -0.7rem; left: auto; }
+.passos { list-style: none; counter-reset: passo; position: relative; margin: 3.2rem 0 0; padding: 0; }
+/* trilha entre as pedras: um tracejado de nanquim de cada pedra até a seguinte */
+.passos li:not(:last-child)::after {
+  content: ""; position: absolute; z-index: 0; left: 1.55rem; top: 1.4rem; height: 100%; width: 1.5px;
+  background: repeating-linear-gradient(to bottom, var(--tinta-media) 0 0.3rem, transparent 0.3rem 0.72rem);
+  opacity: 0.45; transform-origin: 50% 0;
+}
+.passos li { counter-increment: passo; position: relative; padding: 0 0 2.2rem 4.3rem; min-height: 4.4rem; }
+.passos li::before {
+  content: counter(passo);
+  position: absolute; z-index: 1; left: -0.2rem; top: -0.7rem;
+  display: grid; place-items: center; width: 3.5rem; height: 3.1rem; padding-bottom: 0.15rem;
+  background: var(--pedra) center / contain no-repeat;
+  font-family: var(--titulo); font-weight: 600; font-size: 1.5rem; font-variant-numeric: lining-nums; line-height: 1; color: var(--tinta);
+}
+.passos li:nth-child(1) { --pedra: url(img/pedra-1.webp); }
+.passos li:nth-child(2) { --pedra: url(img/pedra-2.webp); }
+.passos li:nth-child(3) { --pedra: url(img/pedra-3.webp); }
+.passos li:nth-child(4) { --pedra: url(img/pedra-4.webp); }
+.passos li:nth-child(even)::before { left: 0.35rem; }
+.passos h3 { text-wrap: balance; }
+.passos h3 span {
+  display: block; margin-top: 0.2rem;
+  font-family: var(--texto); font-weight: 500; font-size: 0.9375rem; letter-spacing: 0.01em;
+  color: var(--tinta-media);
+}
+.passos p { margin: 0.45rem 0 0; color: var(--tinta-media); font-size: 1rem; text-wrap: pretty; }
+.primeira .botao { margin-top: 1.9rem; }
+.fecho { margin: 0.4rem 0 0; padding-top: 1.4rem; border-top: 1px solid var(--fio); font-size: 0.96rem; text-wrap: pretty; }
+
+/* ---------- 6. avaliações ---------- */
+.avaliacoes { padding-block: clamp(2rem, 8vw, 4.5rem); text-align: center; }
+.nota-google { position: relative; display: grid; place-items: center; width: 9.6rem; aspect-ratio: 640 / 626; margin: 0 auto 1.7rem; }
+.nota-google img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.nota-google b { position: relative; font-family: var(--titulo); font-weight: 500; font-size: 2.7rem; font-variant-numeric: lining-nums; line-height: 1; transform: translateY(0.04em); }
+.avaliacoes p { margin: 0.9rem 0 0; color: var(--tinta-media); }
+.botao-linha {
+  display: inline-flex; align-items: center; gap: 0.7rem;
+  min-height: 3rem; margin-top: 1.6rem; padding: 0 1.3rem;
+  border: 1px solid var(--tinta); border-radius: 2px;
+  font-weight: 500; font-size: 0.93rem; text-decoration: none;
+  transition: background-color 0.35s var(--suave), color 0.35s var(--suave);
+}
+@media (hover: hover) { .botao-linha:hover { background: var(--tinta); color: var(--papel); } }
+
+/* ---------- 7. dúvidas ---------- */
+.faq-topo { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
+.vin-cha { width: 3.3rem; margin-bottom: 0.1rem; }
+.faq-lista { margin-top: 1.9rem; border-bottom: 1px solid var(--fio); }
+.faq-lista details { border-top: 1px solid var(--fio); }
+.faq-lista summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 1.2rem;
+  padding: 1.15rem 0; cursor: pointer; list-style: none;
+  font-family: var(--titulo); font-weight: 600; font-size: 1.3rem; line-height: 1.25;
+}
+.faq-lista summary::-webkit-details-marker { display: none; }
+.faq-lista summary::after {
+  content: ""; flex: none; width: 0.85rem; height: 0.85rem;
+  background:
+    linear-gradient(var(--laranja-texto) 0 0) center / 100% 1.5px no-repeat,
+    linear-gradient(var(--laranja-texto) 0 0) center / 1.5px 100% no-repeat;
+  transition: transform 0.4s var(--suave);
+}
+.faq-lista details[open] summary::after { transform: rotate(45deg); }
+.faq-lista details p { margin: 0; padding: 0 2rem 1.35rem 0; max-width: 34rem; color: var(--tinta-media); text-wrap: pretty; }
+
+/* ---------- 8. fechamento ---------- */
+.fechamento { padding-top: clamp(9.5rem, 44vw, 12rem); padding-bottom: 0; overflow: clip visible; }   /* só corta dos lados: o galho pode subir */
+.galho-fim { z-index: 0; top: -3.1rem; left: -1.5rem; width: min(55vw, 17rem); -webkit-mask-image: linear-gradient(to bottom, transparent 3%, #000 36%); mask-image: linear-gradient(to bottom, transparent 3%, #000 36%); }   /* o alto do galho se desfaz no papel, como tinta aguada */
+.galho-fim img { width: 100%; height: auto; transform: scaleX(-1); transform-origin: 50% 0; }
+.contatos { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin-top: 1.9rem; }
+.dados { display: grid; gap: 1.5rem; margin: 3.2rem 0 0; }
+.dados div { padding-top: 1rem; border-top: 1px solid var(--fio); }
+.dados dt { font-size: 0.875rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tinta-media); }
+.dados dd { margin: 0.45rem 0 0; }
+.dados dd span { display: block; color: var(--tinta-media); }
+.dados .elo { display: inline-block; margin-top: 0; }
+.lago {
+  position: relative; margin: 2.6rem calc(var(--margem) * -1) 0; overflow: clip;
+}
+.lago::before { content: ""; position: absolute; z-index: 1; inset: 0 0 auto 0; height: 32%; background: linear-gradient(to bottom, var(--papel) 8%, rgba(244, 238, 222, 0)); }
+.lago > img { width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; object-position: 36% 62%; }
+.lago .garca { z-index: 2; top: 27%; width: clamp(3.2rem, 14vw, 5.6rem); transform: translate(28vw, 0); }
+.lago .g2 { top: 18%; transform: translate(52vw, 0) scale(0.84); }
+
+/* ---------- rodapé ---------- */
+.rodape {
+  position: relative;
+  background: var(--tinta); color: var(--papel-medio);
+  padding: 2.4rem var(--margem) 3.4rem;
+  font-size: 0.86rem; line-height: 1.6;
+}
+/* o rodapé nasce atrás de uma serra, em vez de uma linha reta sobre o lago */
+.rodape::before {
+  content: ""; position: absolute; left: 0; right: 0; bottom: calc(100% - 8px); height: calc(clamp(2.4rem, 11vw, 6.5rem) + 8px);
+  background: var(--tinta); transform: scaleX(-1); pointer-events: none;
+  -webkit-mask: url(img/serra.webp) center bottom / 100% 100% no-repeat;
+          mask: url(img/serra.webp) center bottom / 100% 100% no-repeat;
+}
+.rodape .marca { color: var(--papel); margin-bottom: 1.4rem; }
+.rodape .logo-barras { fill: var(--papel); }
+.rodape .marca small { color: var(--papel-medio); }
+.rodape p { margin: 0 0 0.35rem; max-width: 40rem; }
+.rodape a { text-underline-offset: 0.25em; }
+.rodape p a { display: inline-block; padding: 0.75rem 0; margin: -0.75rem 0; }   /* área de toque maior, sem mudar o desenho */
+.rodape .amostra { margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid rgba(246, 242, 227, 0.16); font-size: 0.8rem; }
+.rodape b { color: var(--papel); font-weight: 600; }
+
+/* ---------- botão que acompanha a pessoa ---------- */
+.fixo {
+  position: fixed; z-index: 20;
+  left: 0.75rem; right: 0.75rem; bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; justify-content: center; gap: 0.8rem;
+  min-height: 3.3rem; padding: 0 1.4rem;
+  background: var(--laranja-texto); color: var(--papel);
+  border-radius: 2px;
+  font-weight: 500; font-size: 0.97rem; text-decoration: none;
+  box-shadow: 0 0.8rem 1.8rem -0.6rem rgba(19, 24, 9, 0.55);
+  transform: translateY(160%); visibility: hidden;
+  transition: transform 0.5s var(--suave), visibility 0s linear 0.5s;
+}
+.fixo svg { width: 1.05rem; height: 1.05rem; flex: none; }
+.fixo.ativo { transform: none; visibility: visible; transition: transform 0.5s var(--suave), visibility 0s; }
+
+/* ---------- movimento ---------- */
+@keyframes subir { from { opacity: 0; transform: translateY(0.9rem); } to { opacity: 1; transform: none; } }
+@keyframes surgir { from { opacity: 0; } to { opacity: 1; } }
+@keyframes chegar { from { opacity: 0; transform: translate(9%, -12%) rotate(5deg); } to { opacity: 1; transform: none; } }
+@keyframes balanco { from { transform: rotate(0deg); } to { transform: rotate(-1.3deg); } }
+@keyframes balanco-espelho { from { transform: scaleX(-1) rotate(0deg); } to { transform: scaleX(-1) rotate(-1.2deg); } }
+@keyframes pintar { from { --giro: -5deg; } to { --giro: 385deg; } }
+@keyframes abrir { from { opacity: 0; transform: translate(-50%, -50%) scale(0.94); } to { opacity: 1; transform: translate(-50%, -50%); } }
+@keyframes fechar-aro { from { --giro: 60deg; } to { --giro: 385deg; } }
+@keyframes pulsar { from { transform: scale(0.4); opacity: 0.9; } to { transform: scale(1); opacity: 0; } }
+@keyframes nevoa-a { from { transform: translateX(-12%); opacity: 1; } to { transform: translateX(22%); opacity: 0.25; } }
+@keyframes nevoa-b { from { transform: translateX(14%); opacity: 1; } to { transform: translateX(-20%); opacity: 0.5; } }
+@keyframes tracar { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes flutuar { from { translate: 0 1.6rem; } to { translate: 0 -1.6rem; } }
+@keyframes aproximar { from { transform: scale(1.12); } to { transform: scale(1); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+
+  /* entrada da primeira tela */
+  .js .topo .marca { animation: surgir 0.9s ease-out 0.1s both; }
+  .js .galho img { animation: chegar 1.7s var(--suave) 0.15s both, balanco 8s ease-in-out 1.85s infinite alternate; }
+  .js .sobre, .js h1 span, .js .apoio, .js .acao { animation: subir 0.9s var(--suave) both; animation-delay: calc(0.15s + var(--i, 0) * 0.08s); }
+  .js .acao { animation-duration: 0.6s; animation-delay: 0.36s; }   /* o botão de agendar não se faz esperar */
+  .js .pintura img { animation: surgir 1.8s ease-out 0.2s both; }
+  .js .retrato { animation: abrir 1.3s var(--suave) 0.9s both; }
+  .js .enso { animation: pintar 1.5s cubic-bezier(0.45, 0.05, 0.2, 1) 1.15s both; }
+  .js .aro figcaption { animation: surgir 0.9s ease-out 2.2s both; }
+
+  /* o que se mexe sozinho, só enquanto está na tela */
+  .faq-lista details[open] p { animation: subir 0.6s var(--suave) both; }
+  @supports (interpolate-size: allow-keywords) {     /* as dúvidas abrem e fecham pela altura, como as queixas */
+    .faq-lista { interpolate-size: allow-keywords; }
+    .faq-lista details::details-content { block-size: 0; overflow: clip; transition: block-size 0.55s var(--suave), content-visibility 0.55s allow-discrete; }
+    .faq-lista details[open]::details-content { block-size: auto; }
+  }
+  .bambu img { animation: balanco-espelho 9s ease-in-out infinite alternate; }
+  .galho-fim img { animation: balanco-espelho 8s ease-in-out infinite alternate; }
+  .longe .galho img, .longe .bambu img, .longe .galho-fim img { animation-play-state: paused; }
+  /* a explicação de cada queixa: o desenho aparece e os pontos acendem um a um, depois pulsam devagar */
+  .q-fig { opacity: 0; transform: translateY(0.7rem) scale(0.97); transition: opacity 0.3s, transform 0.3s; }
+  .aberta .q-fig { opacity: 1; transform: none; transition: opacity 0.9s ease-out 0.2s, transform 1.2s var(--suave) 0.2s; }
+  .q-pt { transform: scale(0); transition: transform 0.5s cubic-bezier(0.2, 0.9, 0.3, 1); }
+  .aberta .q-pt { transform: none; transition-delay: calc(0.95s + var(--n, 0) * 0.17s); }
+  .aberta .q-pt::after { animation: pulsar 2.1s ease-out calc(1.6s + var(--n, 0) * 0.24s) infinite; }
+  .q-letras, .q-leitura, .q-pontas, .q-texto, .q-dentro .elo { opacity: 0; transform: translateY(0.6rem); transition: opacity 0.3s, transform 0.3s; }
+  .aberta :is(.q-letras, .q-leitura, .q-pontas, .q-texto, .q-dentro .elo) { opacity: 1; transform: none; transition: opacity 0.6s ease-out var(--e, 0.04s), transform 0.8s var(--suave) var(--e, 0.04s); }
+  .q.troca:not(.aberta) :is(.q-letras, .q-leitura, .q-pontas, .q-texto, .q-dentro .elo) { transition: opacity 0.6s ease-in 0.08s, transform 0.7s; }
+  .q.troca:not(.aberta) .q-dentro .elo { transition: opacity 0.16s ease-out, transform 0.7s; }   /* o botão da queixa que fecha some antes de ser cortado pelo fechamento */
+  .aberta .q-leitura { --e: 0.16s; } .aberta .q-pontas { --e: 0.36s; } .aberta .q-texto { --e: 0.52s; } .aberta .q-dentro .elo { --e: 0.64s; }
+  .anima .formacao .vin { opacity: 0; transform: translateX(-0.9rem) rotate(-7deg); transition: opacity 0.7s ease-out calc(var(--d, 0s) + 0.15s), transform 1.1s var(--suave) calc(var(--d, 0s) + 0.15s); }
+  .anima .formacao .visto .vin { opacity: 1; transform: none; }
+
+  /* entradas: só valem depois que o script liga a classe "anima"; sem ele tudo já aparece no lugar */
+  .anima [data-rev="sobe"] { opacity: 0; transform: translateY(1.5rem); transition: opacity 0.9s ease-out var(--d, 0s), transform 1.1s var(--suave) var(--d, 0s); }
+  .anima [data-rev="sobe"].visto { opacity: 1; transform: none; }
+  /* título: sobe de trás de uma linha invisível (o script embrulha o texto num span) */
+  .anima h2[data-rev] { overflow: clip; overflow-clip-margin: 0.12em; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+  .anima .h2-dentro { display: block; transform: translateY(130%); transition: transform 1.25s var(--suave); }
+  .anima h2.visto .h2-dentro { transform: none; }
+
+  .anima .pincel::after {
+    content: ""; position: absolute; inset: 0 -40%;
+    background: linear-gradient(100deg, rgba(244, 238, 222, 0) 0, var(--papel) 26%);
+    transform: translateX(-28%);
+    transition: transform 1.3s cubic-bezier(0.5, 0.05, 0.2, 1);
+  }
+  .anima .pincel:is(.visto, .visto *)::after { transform: translateX(104%); }
+  .anima .pincel img { transform: scale(1.08); transition: transform 1.9s var(--suave); }
+  .anima .pincel:is(.visto, .visto *) img { transform: none; }
+
+  .anima .selo { opacity: 0; transform: rotate(-4deg) scale(1.6); transition: opacity 0.2s ease-out 1.5s, transform 0.45s cubic-bezier(0.2, 0.9, 0.3, 1) 1.5s; }
+  .anima .visto .selo { opacity: 1; transform: rotate(-4deg); }
+  .anima .cartao-atlas { opacity: 0; transform: translate(34%, 1.6rem) rotate(10deg); transition: opacity 0.6s ease-out 0.7s, transform 1.4s var(--suave) 0.7s; }
+  .anima .visto .cartao-atlas { opacity: 1; transform: rotate(2.4deg); }
+
+  .anima .aro-pintado { --giro: -5deg; }
+  .anima .visto .aro-pintado { animation: pintar 1.5s cubic-bezier(0.45, 0.05, 0.2, 1) 0.1s both; }
+  .anima .nota-google b { opacity: 0; transition: opacity 0.8s ease-out 1.1s; }
+  .anima .visto b { opacity: 1; }
+
+  .anima .passos li::before { opacity: 0; transform: translateY(-0.9rem) scale(0.9); transition: opacity 0.5s ease-out var(--d, 0s), transform 0.9s var(--suave) var(--d, 0s); }
+  .anima .passos li.visto::before { opacity: 1; transform: none; }
+  .anima .bambu, .anima .galho-fim { opacity: 0; transition: opacity 1.6s ease-out; }
+  .anima .bambu.visto, .anima .galho-fim.visto { opacity: 1; }
+
+  /* detalhes que acompanham a rolagem (navegadores atuais); as garças e as carpas são movidas pelo script */
+  @supports (animation-timeline: view()) {
+    .lago > img { animation: aproximar linear both; animation-timeline: view(); animation-range: entry 0% cover 55%; }
+    .passos li::after { animation: tracar linear both; animation-timeline: view(); animation-range: entry 70% cover 58%; }
+    .flutua { animation: flutuar linear both; animation-timeline: view(); animation-range: cover 0% cover 100%; }
+
+  }
+  /* primeira tela no telefone: rola normalmente; a rolagem só acompanha (o círculo se fecha, a névoa abre a serra, uma garça cruza) */
+  @supports (animation-timeline: view()) {
+    @media (max-width: 899.98px) {
+      .aro-quadro { view-timeline: --aro block; }
+      .cena { view-timeline: --cena block; }
+      .js .enso { animation: surgir 0.9s ease-out 0.5s both, fechar-aro linear both; animation-timeline: auto, --aro; animation-range: normal, entry 20% cover 52%; }
+      .nevoa { animation: nevoa-a linear both; animation-timeline: --cena; animation-range: entry 0% exit 100%; }
+      .n2 { animation-name: nevoa-b; }
+    }
+  }
+}
+
+@media (max-width: 899.98px) {
+  .garca-palco { display: block; position: absolute; z-index: 0; left: 0; top: auto; bottom: 25vw; width: 17vw; transform: translate(-40vw, 0); }   /* cruza sobre a serra, abaixo do nome */
+  .experiencia { padding-top: clamp(11rem, 50vw, 13.5rem); }   /* água livre no alto do lago, para as carpas aparecerem */
+}
+
+@media (max-width: 379.98px) {
+  .tung-foto { float: none; width: 62%; margin: 1rem auto 0.4rem; shape-outside: none; }
+}
+
+@media print {
+  .anima [data-rev], .anima .selo, .anima .cartao-atlas, .anima .nota-google b, .anima .passos li::before { opacity: 1 !important; transform: none !important; }
+  .anima .h2-dentro { transform: none !important; }
+  .anima .pincel::after, .fixo, .carpa, .carpa-parada, .agua, .garcas, .arrasta { display: none !important; }
+  .f-mais { grid-template-rows: 1fr !important; } .f-mais p { visibility: visible !important; } .f-abre { display: none !important; }
+  .q-painel { grid-template-rows: 1fr !important; } .q-dentro { visibility: visible !important; } .q-dentro * { opacity: 1 !important; transform: none !important; }
+}
+
+/* ---------- telefone: página mais curta, sem nada preso ---------- */
+@media (max-width: 899.98px) {
+  .bloco { padding-bottom: clamp(3.2rem, 12vw, 5rem); }
+  .cena { padding-bottom: 64vw; }
+  .aro { width: min(62vw, 17rem); }
+  .credenciais { display: block; }
+  .aro figcaption, .credenciais { margin-inline: calc((100% - 88vw) / 2); }   /* mais largos que o círculo: nome e credenciais numa linha só */
+  .nevoa {
+    display: block; position: absolute; z-index: 0; left: -40%; bottom: 14vw; width: 180%; height: 8rem; pointer-events: none;
+    background: radial-gradient(closest-side, rgba(244, 238, 222, 0.96), rgba(244, 238, 222, 0));
+  }
+  .n2 { bottom: -3vw; height: 6rem; }
+  .medico-texto { margin-top: 1.6rem; }
+  .tung { margin-top: 2.2rem; }
+  .formacao { gap: 0.95rem; margin-top: 1.6rem; }
+  .rodape { padding-bottom: calc(5.6rem + env(safe-area-inset-bottom, 0px)); }   /* o botão de agendar fica à vista até o fim */
+  .experiencia { margin-top: clamp(4rem, 18vw, 9rem); padding-bottom: 2.2rem; }
+  .foto-consulta { width: 78%; margin-top: 1.8rem; }
+  .passos { margin-top: 2.8rem; }
+  .avaliacoes { padding-block: 0.6rem 1.8rem; text-align: left; }
+  .faq { padding-top: 1.9rem; }
+  .avaliacoes .miolo { display: grid; grid-template-columns: 6.6rem 1fr; column-gap: 1.2rem; align-items: center; }
+  .nota-google { grid-row: 1 / span 3; width: 6.6rem; margin: 0; }
+  .nota-google b { font-size: 1.95rem; }
+  .avaliacoes h2 { font-size: 1.55rem; }
+  .avaliacoes p { margin-top: 0.25rem; font-size: 0.95rem; }
+  .botao-linha { justify-self: start; min-height: 2.75rem; margin-top: 0.6rem; padding: 0; border: 0; text-decoration: underline; text-decoration-color: var(--laranja); text-decoration-thickness: 1px; text-underline-offset: 0.28em; }
+  .fechamento { padding-top: clamp(7.8rem, 36vw, 10.4rem); }
+  .dados { gap: 1.05rem; margin-top: 1.9rem; }
+  .lago { margin-top: 2rem; }
+  .lago > img { aspect-ratio: 16 / 9; }
+}
+
+/* ---------- computador ---------- */
+@media (min-width: 900px) {
+  .topo { padding-top: 1.7rem; }
+  .abertura::after { display: none; }
+  .abertura {
+    min-height: 100svh;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center; column-gap: clamp(3rem, 9vw, 9rem);
+    padding-top: 5.5rem; padding-bottom: 3rem;
+    padding-right: clamp(3.5rem, 9vw, 9rem);
+  }
+  .galho { top: -1rem; right: -1.5rem; width: clamp(19rem, 31vw, 29rem); z-index: 4; }
+  .texto { padding-top: 0; max-width: 34rem; justify-self: start; }
+  h1 { font-size: clamp(3rem, 4.6vw, 4.2rem); }
+  .apoio { font-size: 1.05rem; }
+  .cena { margin-top: 0; padding-bottom: 0; }
+  .pintura {
+    position: relative; left: auto; bottom: auto;
+    width: auto; height: min(80svh, 46rem);
+    -webkit-mask-image: none; mask-image: none;
+    outline: 1px solid var(--fio);
+    box-shadow: 0 2.2rem 3.5rem -2.2rem rgba(33, 40, 21, 0.45);
+  }
+  .aro { position: absolute; left: -47%; top: 6%; width: 92%; margin: 0; }
+  .aro figcaption { margin: 1rem 0 0 calc(50% - 1.2rem); width: max-content; translate: -100% 0; text-align: right; }
+
+  .bloco { padding-block: clamp(6rem, 10vw, 9.5rem); }
+  .primeira { padding-top: clamp(12rem, 17vw, 16rem); }
+  h2 { font-size: clamp(2.6rem, 3.7vw, 3.4rem); }
+  .lide { font-size: 1.05rem; }
+  .duas { display: grid; grid-template-columns: 5fr 6fr; column-gap: clamp(3rem, 8vw, 7rem); align-items: start; }
+
+  .queixas { padding-top: clamp(7rem, 11vw, 10rem); }
+  .garcas { top: 1rem; height: 11rem; }
+  .queixas .duas > div:first-child { display: flex; flex-direction: column; }
+  .queixas-topo { display: contents; }
+  .queixas .lide { order: 2; }
+  .vin-lotus { order: 3; width: 13rem; margin: 3.4rem 0 0; }
+  .queixas-lista { margin-top: 0.5rem; }
+  .q-abre { padding-block: 1.35rem 1.45rem; }
+  .q h3 { font-size: 1.85rem; }
+  .q-dentro { max-width: 30rem; }
+  .formacao { gap: 1.5rem; }
+  .formacao li { grid-template-columns: 5.2rem 1fr; }
+  .tung-foto { width: 38%; }
+  .faq-topo { flex-direction: column; align-items: flex-start; }
+  .vin-cha { width: 5rem; margin-top: 2.4rem; }
+  .quadro { height: min(54vh, 27rem); }
+
+  .medico { padding-top: 2rem; }
+  .medico-grade { align-items: center; }
+  .colagem { padding-bottom: 3.6rem; }
+  .foto-nelson { width: 86%; }
+  .cartao-atlas { width: 50%; right: 0; }
+  .colagem .selo { bottom: 5.6rem; width: 3rem; height: 3rem; }
+  .medico-texto { margin-top: 0; }
+  .tung { display: grid; grid-template-columns: 6fr 5fr; column-gap: clamp(3rem, 8vw, 7rem); align-items: start; }
+  .tung h3 { margin-top: 0.4rem; }
+
+  .experiencia { margin-top: clamp(9rem, 15vw, 15rem); padding-top: clamp(11rem, 15vw, 14rem); padding-bottom: clamp(5rem, 8vw, 8rem); }
+  .frase { width: min(46vw, 36rem); padding-left: 3rem; }
+  .faixa { gap: 2.4rem; }
+
+  .primeira h2 { max-width: none; }
+  .garcas .g2 { top: 20%; }
+  .bambu { top: 5rem; right: auto; left: -4.6rem; width: clamp(9rem, 13vw, 14rem); z-index: 0; }
+  .bambu img { transform: none; animation-name: balanco; }
+  .foto-consulta { width: 92%; margin-top: 2.8rem; }
+  .passos { margin-top: 1.4rem; }
+  .passos h3 { font-size: 1.6rem; }
+
+  .avaliacoes { padding-block: 1rem 3rem; }
+  .faq .duas { grid-template-columns: 4fr 7fr; }
+  .faq-lista { margin-top: 0.3rem; }
+  .faq-lista summary { font-size: 1.45rem; padding-block: 1.3rem; }
+
+  .fechamento { padding-top: clamp(11rem, 15vw, 15rem); padding-bottom: 0; }
+  .galho-fim { width: clamp(17rem, 26vw, 25rem); }
+  .fechamento .duas { grid-template-columns: 6fr 5fr; align-items: end; }
+  .dados { margin-top: 0; }
+  .lago { margin-top: 4.5rem; }
+  .lago > img { aspect-ratio: 16 / 5; object-position: 50% 40%; }
+
+  .rodape { padding-block: 2.4rem 2.6rem; }
+  .fixo { left: auto; right: 0.35rem; bottom: 1.4rem; min-height: 2.9rem; padding: 0 0.8rem; gap: 0.5rem; font-size: 0.9rem; }
+  .fixo .f-resto, .fixo svg:last-child { display: none; }   /* no computador basta "Agendar" com o sinal do WhatsApp: cabe na margem */
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#topo" aria-label="Clínica Tung, início">
+    <svg class="logo" viewBox="0 0 58 58" aria-hidden="true">
+      <path class="logo-t" d="M0 0H58V6H56V2H33V54H38V56H20V54H25V2H2V6H0Z"/>
+      <g class="logo-barras">
+        <rect x="4" y="6" width="17" height="5"/><rect x="37" y="6" width="17" height="5"/>
+        <rect x="4" y="14.5" width="17" height="5"/><rect x="37" y="14.5" width="17" height="5"/>
+        <rect x="4" y="23" width="17" height="5"/><rect x="37" y="23" width="17" height="5"/>
+        <rect x="4" y="31.5" width="50" height="5"/><rect x="4" y="40" width="50" height="5"/>
+        <rect x="4" y="48.5" width="17" height="5"/><rect x="37" y="48.5" width="17" height="5"/>
+      </g>
+    </svg>
+    <span>Clínica Tung<small>Acupuntura</small></span>
+  </a>
+</header>
+
+<main>
+  <!-- 1. primeira tela: a serra ao amanhecer -->
+  <section class="abertura" id="topo" data-pausa>
+   <div class="palco">
+    <div class="galho" data-camada="0.34" aria-hidden="true"><img src="img/galho.webp" width="760" height="649" alt=""></div>
+
+    <div class="texto">
+      <p class="sobre" style="--i:0">Acupuntura médica · Barra da Tijuca</p>
+      <h1>
+        <span style="--i:1">Acupuntura</span>
+        <span style="--i:2">feita <em>por médico</em>,</span>
+        <span style="--i:3">na Barra da Tijuca.</span>
+      </h1>
+      <p class="apoio" style="--i:4">O Dr. Nelson Bellotto Junior é médico há 35 anos, 30 deles dedicados à Acupuntura e à Medicina Chinesa. Aqui, cada tratamento começa por escutar você.</p>
+      <div class="acao" style="--i:5" data-vigia>
+        <a class="botao" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Agendar pelo WhatsApp
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+        </a>
+        <p class="resposta">Quem responde é a Flávia, em geral na hora.</p>
+      </div>
+    </div>
+
+    <div class="cena">
+      <div class="pintura" data-camada="-0.07" aria-hidden="true"><img src="img/paisagem.webp" width="1080" height="1920" alt="" fetchpriority="high"></div>
+      <div class="nevoa n1" aria-hidden="true"></div>
+      <div class="nevoa n2" aria-hidden="true"></div>
+      <figure class="aro" data-camada="0.1">
+        <div class="aro-quadro">
+          <div class="retrato"><img src="img/nelson-9987-centro.jpg" width="640" height="640" alt="Dr. Nelson Bellotto Junior, de óculos e camisa clara, olhando para a câmera com um sorriso leve."></div>
+          <img class="enso" src="img/enso.webp" width="560" height="548" alt="">
+        </div>
+        <figcaption><b>Dr. Nelson Bellotto Junior</b>Médico · CRM e RQE a confirmar</figcaption>
+        <ul class="credenciais" data-rev="sobe">
+          <li>Médico há 35 anos</li>
+          <li>Título de especialista pela AMB</li>
+          <li>Autor do atlas de Acupuntura Tung</li>
+        </ul>
+      </figure>
+      <span aria-hidden="true" class="garca-palco ave"><i></i><i></i></span>
+    </div>
+   </div>
+  </section>
+
+  <!-- 2. o que mais traz pacientes: as garças atravessam -->
+  <section class="bloco queixas" id="queixas">
+    <div class="enfeite garcas" aria-hidden="true" data-rev>
+      <span class="garca g1 ave"><i></i><i></i></span>
+      <span class="garca g2 ave"><i></i><i></i></span>
+      <span class="garca g3 ave"><i></i><i></i></span>
+    </div>
+    <div class="miolo duas">
+      <div>
+        <div class="queixas-topo">
+          <h2 data-rev>O que mais traz pacientes à clínica</h2>
+          <img class="vin vin-lotus" src="img/vin-lotus.webp" width="358" height="400" alt="" aria-hidden="true" data-rev="sobe">
+        </div>
+        <p class="lide" data-rev="sobe">Cada pessoa chega com a sua história. Estas são as queixas mais comuns por aqui.</p>
+      </div>
+      <div>
+        <ul class="queixas-lista">
+          <li class="q" data-rev="sobe">
+            <h3><button type="button" class="q-abre" aria-expanded="false" aria-controls="q-coluna">Dor na coluna<span class="q-mais">como a Tung aborda</span></button></h3>
+            <a class="queixa-ir" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.%20Minha%20queixa%3A%20dor%20na%20coluna." aria-label="Agendar pelo WhatsApp: dor na coluna"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3a7 7 0 0 0-6.1 10.4L3 17l3.7-.9A7 7 0 1 0 10 3Z"/></svg><span>agendar</span></a>
+            <div class="q-painel" id="q-coluna"><div class="q-dentro">
+              <figure class="q-fig" aria-hidden="true"><img src="img/ponto-mao.webp" width="400" height="644" loading="lazy" decoding="async" fetchpriority="low" alt=""><i class="q-pt" style="--x:36.8%;--y:66.0%;--n:0"></i><i class="q-pt" style="--x:34.6%;--y:51.3%;--n:1"></i></figure>
+              <p class="q-letras" lang="zh-Hant" aria-hidden="true">靈骨 · 大白</p>
+              <p class="q-leitura">Ling Gu · Da Bai</p>
+              <dl class="q-pontas"><div><dt>onde dói</dt><dd>coluna lombar</dd></div><div><dt>onde fica o ponto</dt><dd>dorso da mão</dd></div></dl>
+              <p class="q-texto">A queixa mais frequente de quem nos procura. Na Acupuntura Tung, a coluna lombar costuma ser tratada por pontos na mão, longe de onde dói. Quais pontos usar, o Dr. Nelson define na avaliação.</p>
+              <a class="elo" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.%20Minha%20queixa%3A%20dor%20na%20coluna.">Falar da minha coluna no WhatsApp</a>
+            </div></div>
+          </li>
+          <li class="q" data-rev="sobe" style="--d:0.08s">
+            <h3><button type="button" class="q-abre" aria-expanded="false" aria-controls="q-joelho">Dor no joelho<span class="q-mais">como a Tung aborda</span></button></h3>
+            <a class="queixa-ir" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.%20Minha%20queixa%3A%20dor%20no%20joelho." aria-label="Agendar pelo WhatsApp: dor no joelho"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3a7 7 0 0 0-6.1 10.4L3 17l3.7-.9A7 7 0 1 0 10 3Z"/></svg><span>agendar</span></a>
+            <div class="q-painel" id="q-joelho"><div class="q-dentro">
+              <figure class="q-fig alta" aria-hidden="true"><img src="img/ponto-ombro.webp" width="330" height="737" loading="lazy" decoding="async" fetchpriority="low" alt=""><i class="q-pt" style="--x:23.1%;--y:41.6%;--n:0"></i></figure>
+              <p class="q-letras" lang="zh-Hant" aria-hidden="true">肩中</p>
+              <p class="q-leitura">Jian Zhong</p>
+              <dl class="q-pontas"><div><dt>onde dói</dt><dd>joelho</dd></div><div><dt>onde fica o ponto</dt><dd>ombro</dd></div></dl>
+              <p class="q-texto">De atletas a pessoas idosas. Para o joelho, um dos pontos clássicos do método fica no ombro. Quais pontos usar, o Dr. Nelson define na avaliação.</p>
+              <a class="elo" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.%20Minha%20queixa%3A%20dor%20no%20joelho.">Falar do meu joelho no WhatsApp</a>
+            </div></div>
+          </li>
+          <li class="q" data-rev="sobe" style="--d:0.16s">
+            <h3><button type="button" class="q-abre" aria-expanded="false" aria-controls="q-ansiedade">Ansiedade<span class="q-mais">como a Tung aborda</span></button></h3>
+            <a class="queixa-ir" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.%20Minha%20queixa%3A%20ansiedade." aria-label="Agendar pelo WhatsApp: ansiedade"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3a7 7 0 0 0-6.1 10.4L3 17l3.7-.9A7 7 0 1 0 10 3Z"/></svg><span>agendar</span></a>
+            <div class="q-painel" id="q-ansiedade"><div class="q-dentro">
+              <p class="q-letras" lang="zh-Hant" aria-hidden="true">望 · 聞 · 問 · 切</p>
+              <p class="q-leitura">olhar · ouvir · perguntar · tocar</p>
+              <figure class="q-fig larga" aria-hidden="true"><img src="img/ponto-pulso.webp" width="720" height="464" loading="lazy" decoding="async" fetchpriority="low" alt=""><i class="q-pt p" style="--x:32.3%;--y:55.0%;--n:0"></i><i class="q-pt p" style="--x:38.6%;--y:57.2%;--n:1"></i><i class="q-pt p" style="--x:44.8%;--y:55.0%;--n:2"></i></figure>
+              <dl class="q-pontas"><div><dt>o que você sente</dt><dd>sono, cansaço, agitação</dd></div><div><dt>tudo entra no</dt><dd>diagnóstico</dd></div></dl>
+              <p class="q-texto">Para a Medicina Chinesa, o que você sente também faz parte do diagnóstico. A avaliação começa pelos quatro exames tradicionais: olhar, ouvir, perguntar e tocar.</p>
+              <a class="elo" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.%20Minha%20queixa%3A%20ansiedade.">Falar da minha ansiedade no WhatsApp</a>
+            </div></div>
+          </li>
+          <li class="q" data-rev="sobe" style="--d:0.24s">
+            <h3><button type="button" class="q-abre" aria-expanded="false" aria-controls="q-pes">Dores nos pés<span class="q-mais">como a Tung aborda</span></button></h3>
+            <a class="queixa-ir" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.%20Minha%20queixa%3A%20dores%20nos%20p%C3%A9s." aria-label="Agendar pelo WhatsApp: dores nos pés"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3a7 7 0 0 0-6.1 10.4L3 17l3.7-.9A7 7 0 1 0 10 3Z"/></svg><span>agendar</span></a>
+            <div class="q-painel" id="q-pes"><div class="q-dentro">
+              <figure class="q-fig alta" aria-hidden="true"><img src="img/ponto-polegar.webp" width="350" height="785" loading="lazy" decoding="async" fetchpriority="low" alt=""><i class="q-pt p" style="--x:10.0%;--y:50.1%;--n:0"></i><i class="q-pt p" style="--x:11.5%;--y:53.5%;--n:1"></i><i class="q-pt p" style="--x:13.1%;--y:56.9%;--n:2"></i><i class="q-pt p" style="--x:15.0%;--y:60.4%;--n:3"></i><i class="q-pt p" style="--x:16.9%;--y:63.8%;--n:4"></i></figure>
+              <p class="q-letras" lang="zh-Hant" aria-hidden="true">五虎</p>
+              <p class="q-leitura">Wu Hu · os cinco tigres</p>
+              <dl class="q-pontas"><div><dt>onde dói</dt><dd>calcanhar e dedos</dd></div><div><dt>onde fica o ponto</dt><dd>polegar</dd></div></dl>
+              <p class="q-texto">Fascite plantar, tendinopatias e dor no calcanhar estão entre as queixas que chegam. Na Acupuntura Tung, um grupo clássico de pontos ligados aos pés fica no polegar. Quais pontos usar, o Dr. Nelson define na avaliação.</p>
+              <a class="elo" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.%20Minha%20queixa%3A%20dores%20nos%20p%C3%A9s.">Falar dos meus pés no WhatsApp</a>
+            </div></div>
+          </li>
+        </ul>
+        <p class="fora-da-lista">Sua queixa não está aqui? <a class="elo" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Conte para a gente pelo WhatsApp.</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. quem atende -->
+  <section class="bloco medico" id="medico">
+    <div class="miolo duas medico-grade">
+      <div class="colagem" data-rev>
+        <figure class="pincel mancha-b foto-nelson"><img src="img/nelson-9895.webp" width="860" height="1075" loading="lazy" decoding="async" alt="Dr. Nelson concentrado durante um atendimento, com plantas e a caligrafia chinesa da clínica ao fundo."></figure>
+        <figure class="cartao-atlas flutua">
+          <img src="img/atlas-0018.webp" width="900" height="600" loading="lazy" decoding="async" alt="O livro Acupuntura Tung, Atlas Ilustrado dos Pontos, de Nelson Bellotto Junior, ao lado de uma cabeça de Buda.">
+          <figcaption>O atlas escrito pelo Dr. Nelson, na estante da clínica.</figcaption>
+        </figure>
+        <span class="selo" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M0 0H58V6H56V2H33V54H38V56H20V54H25V2H2V6H0Z"/><rect x="4" y="6" width="17" height="5"/><rect x="37" y="6" width="17" height="5"/><rect x="4" y="14.5" width="17" height="5"/><rect x="37" y="14.5" width="17" height="5"/><rect x="4" y="23" width="17" height="5"/><rect x="37" y="23" width="17" height="5"/><rect x="4" y="31.5" width="50" height="5"/><rect x="4" y="40" width="50" height="5"/><rect x="4" y="48.5" width="17" height="5"/><rect x="37" y="48.5" width="17" height="5"/></svg></span>
+      </div>
+      <div class="medico-texto">
+        <p class="chamada">Quem atende você</p>
+        <h2 data-rev>Dr. Nelson Bellotto Junior</h2>
+        <p class="registro">Médico · CRM e RQE a confirmar</p>
+        <p class="lide" data-rev="sobe">É o Dr. Nelson quem conduz cada etapa: a avaliação, o diagnóstico e a sessão.</p>
+        <ul class="formacao" id="formacao">
+          <li data-rev="sobe"><img class="vin" src="img/vin-rolo.webp" width="220" height="122" loading="lazy" decoding="async" alt=""><div><h4>Especialista pela UNIFESP</h4><div class="f-mais"><p>Em Medicina Chinesa e Acupuntura. Título de Especialista pelo Colégio Médico de Acupuntura, da Associação Médica Brasileira.</p></div></div></li>
+          <li data-rev="sobe" style="--d:0.05s"><img class="vin" src="img/vin-pincel.webp" width="220" height="92" loading="lazy" decoding="async" alt=""><div><h4>Professor por 20 anos</h4><div class="f-mais"><p>Responsável pela disciplina eletiva de Medicina Chinesa e Acupuntura da Faculdade de Medicina do ABC.</p></div></div></li>
+          <li data-rev="sobe" style="--d:0.1s"><img class="vin" src="img/vin-agulhas.webp" width="220" height="89" loading="lazy" decoding="async" alt=""><div><h4>Introdutor da Acupuntura Tung no Brasil</h4></div></li>
+          <li data-rev="sobe" style="--d:0.15s"><img class="vin" src="img/vin-livro.webp" width="196" height="137" loading="lazy" decoding="async" alt=""><div><h4>Autor do primeiro atlas em português</h4><div class="f-mais"><p>“Acupuntura Tung: Atlas Ilustrado dos Pontos”, hoje na segunda edição.</p></div></div></li>
+          <li data-rev="sobe" style="--d:0.2s"><img class="vin" src="img/vin-barco.webp" width="220" height="199" loading="lazy" decoding="async" alt=""><div><h4>Especializações internacionais</h4><div class="f-mais"><p>Califórnia, Nova York e China, com referências mundiais da Acupuntura: Robert Chu, Richard Teh-Fu Tan, Nguyen Van Nghi, Ysao Yamamura, Tran Viet Dzung e Susan Johnson.</p></div></div></li>
+        </ul>
+        <button type="button" class="f-abre" aria-expanded="false" aria-controls="formacao"><span>Ver a formação em detalhe</span></button>
+      </div>
+    </div>
+
+    <div class="miolo tung">
+      <p class="destaque" data-rev="sobe">Acupuntura feita por médico: diagnóstico, segurança e ética em cada sessão.</p>
+      <div class="tung-texto" data-rev="sobe" style="--d:0.12s">
+        <h3>O que é a Acupuntura Tung</h3>
+        <figure class="pincel mancha-a tung-foto"><img src="img/mao-9943.webp" width="760" height="950" loading="lazy" decoding="async" alt="Mãos do Dr. Nelson aplicando uma agulha fina na palma da mão de um paciente."></figure>
+        <p>É um método tradicional chinês, transmitido por gerações na família do Mestre Tung. Usa poucos pontos, muitos deles nas mãos, nos braços e nas pernas, escolhidos de acordo com a avaliação de cada pessoa.</p>
+        <a class="botao" data-vigia href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Agendar com o Dr. Nelson
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. a experiência: o lago à noite, com as carpas -->
+  <section class="bloco experiencia" id="experiencia" data-pausa>
+    <div class="enfeite serra" aria-hidden="true"></div>
+    <div class="enfeite serra-pe" aria-hidden="true"></div>
+    <canvas class="enfeite carpa" data-img="img/carpa-reta-1.webp" aria-hidden="true"></canvas>
+    <canvas class="enfeite carpa" data-img="img/carpa-reta-2.webp" aria-hidden="true"></canvas>
+    <div class="miolo">
+      <h2 data-rev>Um momento <em>seu</em>, no meio da semana</h2>
+      <div class="exp-texto" data-rev="sobe">
+        <p>Aqui a sessão não acontece numa maca. Você se acomoda numa poltrona reclinável, com plantas por toda a volta e sons da natureza ao fundo. Muitos pacientes adormecem.</p>
+        <p>Para muita gente, é a hora de paz da semana: um presente que a pessoa dá a si mesma.</p>
+      </div>
+    </div>
+    <div class="passeio">
+        <div class="faixa" role="group" aria-label="O ambiente da clínica" tabindex="0">
+          <figure>
+            <div class="quadro"><img src="img/plantas-0060.webp" width="760" height="950" loading="lazy" decoding="async" alt="Canto da clínica com biombo de bambu e vários vasos de plantas."></div>
+            <figcaption>Plantas por toda a volta</figcaption>
+          </figure>
+          <figure>
+            <div class="quadro"><img src="img/sons-0024.webp" width="760" height="950" loading="lazy" decoding="async" alt="Luminária de luz amarela, um pequeno Buda e uma planta sobre a mesa de vidro."></div>
+            <figcaption>Luz suave</figcaption>
+          </figure>
+          <figure>
+            <div class="quadro quadrado"><img src="img/poltrona-9977.webp" width="1100" height="1100" loading="lazy" decoding="async" alt="Pés de um paciente com agulhas finas, apoiados na poltrona azul, com plantas ao fundo."></div>
+            <figcaption>Na poltrona, durante a sessão</figcaption>
+          </figure>
+          <p class="frase">Antes de tratar o que dói, é preciso olhar para quem sente.</p>
+        </div>
+        <div class="arrasta">
+          <input class="puxador" type="range" min="0" max="1000" value="0" step="1" aria-label="Arraste para passar as fotos da clínica">
+          <span class="arrasta-dica" aria-hidden="true">arraste para ver a clínica</span>
+        </div>
+    </div>
+  </section>
+
+  <!-- 5. como é a primeira vez: o caminho de pedras, entre os bambus -->
+  <section class="bloco primeira" id="primeira-vez" data-pausa>
+    <div class="enfeite bambu" aria-hidden="true" data-rev><img src="img/bambu.webp" width="440" height="827" loading="lazy" decoding="async" alt=""></div>
+    <div class="miolo duas">
+      <div>
+        <h2 data-rev>Como é a primeira vez</h2>
+        <div class="com-selo foto-consulta" data-rev>
+          <figure class="pincel mancha-c"><img src="img/consulta-9998.webp" width="860" height="1075" loading="lazy" decoding="async" alt="Dr. Nelson à mesa, conversando com uma paciente durante a avaliação, sob a caligrafia chinesa."></figure>
+          <span class="selo" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M0 0H58V6H56V2H33V54H38V56H20V54H25V2H2V6H0Z"/><rect x="4" y="6" width="17" height="5"/><rect x="37" y="6" width="17" height="5"/><rect x="4" y="14.5" width="17" height="5"/><rect x="37" y="14.5" width="17" height="5"/><rect x="4" y="23" width="17" height="5"/><rect x="37" y="23" width="17" height="5"/><rect x="4" y="31.5" width="50" height="5"/><rect x="4" y="40" width="50" height="5"/><rect x="4" y="48.5" width="17" height="5"/><rect x="37" y="48.5" width="17" height="5"/></svg></span>
+        </div>
+      </div>
+      <div>
+        <ol class="passos">
+          <li data-rev="sobe"><h3>Você chama no WhatsApp</h3><p>A Flávia tira as suas dúvidas, envia os valores e marca o seu horário.</p></li>
+          <li data-rev="sobe" style="--d:0.1s"><h3>Avaliação com o Dr. Nelson <span>Cerca de 30 minutos</span></h3><p>Você conta o que sente e o que trouxe você até aqui. Para a Medicina Chinesa, tudo faz parte do diagnóstico: a dor, o cansaço, a tristeza, a ansiedade, a agitação.</p></li>
+          <li data-rev="sobe" style="--d:0.1s"><h3>A sua sessão de acupuntura <span>Cerca de 40 minutos</span></h3><p>No mesmo dia, logo depois da avaliação.</p></li>
+          <li data-rev="sobe" style="--d:0.1s"><h3>O acompanhamento</h3><p>Em geral, uma sessão por semana. A cada encontro, o tratamento é ajustado ao que você sentiu naquela semana.</p></li>
+        </ol>
+        <a class="botao" data-vigia href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Agendar a minha avaliação
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. avaliações -->
+  <section class="bloco avaliacoes" id="avaliacoes">
+    <div class="miolo" data-rev>
+      <div class="nota-google" aria-hidden="true"><img class="aro-pintado" src="img/enso.webp" width="560" height="548" decoding="async" alt=""><b>5,0</b></div>
+      <h2>Quem já passou por aqui</h2>
+      <p>Nota 5,0 no Google <span class="confirmar">(a confirmar)</span></p>
+      <a class="botao-linha" href="https://share.google/SUtoeuL9t54QuIgqh" target="_blank" rel="noopener">Ver as avaliações no Google</a>
+    </div>
+  </section>
+
+  <!-- 7. dúvidas frequentes -->
+  <section class="bloco faq" id="duvidas">
+    <div class="miolo duas">
+      <div class="faq-topo"><h2 data-rev>Dúvidas frequentes</h2><img class="vin vin-cha" src="img/vin-cha.webp" width="214" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true" data-rev="sobe"></div>
+      <div class="faq-lista" data-rev="sobe">
+        <details open><summary>Acupuntura dói?</summary><p>As agulhas são muito finas. A maioria dos pacientes relata pouco ou nenhum desconforto.</p></details>
+        <details><summary>Quem aplica a acupuntura?</summary><p>O Dr. Nelson Bellotto Junior, médico, em todas as sessões.</p></details>
+        <details><summary>Quantas sessões vou precisar?</summary><p>Varia de pessoa para pessoa. Depois da avaliação, o Dr. Nelson explica o plano indicado para o seu caso.</p></details>
+        <details><summary>Quanto custa?</summary><p>Os valores são enviados pelo WhatsApp. Há sessão avulsa, pacotes e planos, e você escolhe depois da avaliação. <a class="elo" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20saber%20os%20valores.">Pedir os valores pelo WhatsApp</a></p></details>
+        <details><summary>Vocês atendem por convênio?</summary><p>Não trabalhamos com convênio. Fornecemos recibo para você pedir reembolso ao seu plano de saúde.</p></details>
+        <details><summary>Quais são os dias e horários?</summary><p>Quartas e sextas, das 14h às 18h. Sábados de manhã, a combinar. Sempre com hora marcada.</p></details>
+        <details><summary>Tem estacionamento?</summary><p>Sim, estacionamento pago no próprio prédio.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. fechamento: o lago ao entardecer -->
+  <section class="bloco fechamento" id="contato" data-pausa>
+    <div class="enfeite galho-fim" aria-hidden="true" data-rev><img src="img/galho.webp" width="760" height="649" loading="lazy" decoding="async" alt=""></div>
+    <div class="miolo duas">
+      <div>
+        <h2 data-rev>O seu cuidado começa <em>com uma conversa</em>.</h2>
+        <p class="lide" data-rev="sobe">Chame no WhatsApp, conte o que você sente e marque a sua avaliação.</p>
+        <div class="contatos" data-rev="sobe" style="--d:0.1s">
+          <a class="botao" data-vigia href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Agendar pelo WhatsApp
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+          </a>
+          <a class="elo" href="tel:+5521964033703">Ligar: (21) 96403-3703</a>
+        </div>
+      </div>
+      <dl class="dados">
+        <div data-rev="sobe">
+          <dt>Onde estamos</dt>
+          <dd>Av. Evandro Lins e Silva, 840, sala 1910
+            <span>Centro Empresarial Office Tower · Barra da Tijuca, Rio de Janeiro</span>
+            <a class="elo" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Evandro%20Lins%20e%20Silva%2C%20840%20-%20Barra%20da%20Tijuca%2C%20Rio%20de%20Janeiro" target="_blank" rel="noopener">Como chegar</a>
+          </dd>
+        </div>
+        <div data-rev="sobe" style="--d:0.08s">
+          <dt>Atendimento</dt>
+          <dd>Quartas e sextas, das 14h às 18h
+            <span>Sábados de manhã, a combinar · Com hora marcada</span>
+          </dd>
+        </div>
+        <div data-rev="sobe" style="--d:0.16s">
+          <dt>Estacionamento</dt>
+          <dd>Pago, no próprio prédio</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="lago" aria-hidden="true" data-rev>
+      <img src="img/lago.webp" width="1600" height="900" loading="lazy" decoding="async" alt="">
+      <span class="enfeite garca g1 ave"><i></i><i></i></span>
+      <span class="enfeite garca g2 ave"><i></i><i></i></span>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <a class="marca" href="#topo" aria-label="Clínica Tung, voltar ao início">
+      <svg class="logo" viewBox="0 0 58 58" aria-hidden="true">
+        <path class="logo-t" d="M0 0H58V6H56V2H33V54H38V56H20V54H25V2H2V6H0Z"/>
+        <g class="logo-barras">
+          <rect x="4" y="6" width="17" height="5"/><rect x="37" y="6" width="17" height="5"/>
+          <rect x="4" y="14.5" width="17" height="5"/><rect x="37" y="14.5" width="17" height="5"/>
+          <rect x="4" y="23" width="17" height="5"/><rect x="37" y="23" width="17" height="5"/>
+          <rect x="4" y="31.5" width="50" height="5"/><rect x="4" y="40" width="50" height="5"/>
+          <rect x="4" y="48.5" width="17" height="5"/><rect x="37" y="48.5" width="17" height="5"/>
+        </g>
+      </svg>
+      <span>Clínica Tung<small>Acupuntura Médica</small></span>
+    </a>
+    <p>Clínica Tung · Acupuntura Médica · <a href="https://www.instagram.com/clinicatung/" target="_blank" rel="noopener">Instagram @clinicatung</a></p>
+    <p>Responsável técnico: Dr. Nelson Bellotto Junior · Médico · CRM e RQE a confirmar</p>
+    <p class="amostra"><b>Amostra, versão 6: página mais curta, sem rolagem presa.</b> Os textos partem do roteiro aprovado, com ajustes a confirmar. O que está marcado “a confirmar” depende da família. As informações sobre pontos, nas queixas, são um exemplo e precisam ser validadas pelo Dr. Nelson. As ilustrações foram geradas para a clínica; as fotos são do ensaio.</p>
+  </div>
+</footer>
+
+<a class="fixo" aria-label="Agendar pelo WhatsApp" href="https://wa.me/5521964033703?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Cl%C3%ADnica%20Tung%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3a7 7 0 0 0-6.1 10.4L3 17l3.7-.9A7 7 0 1 0 10 3Z"/></svg><span>Agendar<span class="f-resto"> pelo WhatsApp</span></span>
+  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+</a>
+
+<script>
+(function () {
+  var raiz = document.documentElement;
+  var secao = document.querySelector('.abertura');
+  var temVigia = 'IntersectionObserver' in window;
+  var calmo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function cada(sel, f) { [].forEach.call(document.querySelectorAll(sel), f); }
+
+  var seguraFixo = function () {};
+  if (temVigia) {
+    /* botão que acompanha: some enquanto um botão de agendar da página está à vista */
+    var fixo = document.querySelector('.fixo'), aVista = 0, presoFixo = 0;
+    var mostraFixo = function () { fixo.classList.toggle('ativo', aVista === 0 && !presoFixo); };
+    seguraFixo = function () { presoFixo++; mostraFixo(); setTimeout(function () { presoFixo--; mostraFixo(); }, 1150); };   /* ao abrir uma queixa, a barra espera o botão da queixa chegar */
+    var vigia = new IntersectionObserver(function (itens) {
+      itens.forEach(function (i) {
+        var antes = i.target._aVista === true;
+        if (i.isIntersecting && !antes) aVista++;
+        if (!i.isIntersecting && antes) aVista--;
+        i.target._aVista = i.isIntersecting;
+      });
+      mostraFixo();
+    });
+    cada('[data-vigia]', function (el) { vigia.observe(el); });
+    /* o elo de WhatsApp de dentro de uma queixa também conta, mas só quando está de fato à mostra (queixa aberta) */
+    var vigiaElo = new IntersectionObserver(function (itens) {
+      itens.forEach(function (i) {
+        var antes = i.target._aVista === true, agora = i.intersectionRatio >= 0.9;
+        if (agora && !antes) aVista++;
+        if (!agora && antes) aVista--;
+        i.target._aVista = agora;
+      });
+      mostraFixo();
+    }, { threshold: [0, 0.9, 1] });
+    cada('.q-dentro .elo', function (el) { vigiaElo.observe(el); });
+    if (window.matchMedia('(min-width: 900px)').matches) cada('.dados', function (el) { vigia.observe(el); });
+
+    /* o que se mexe sozinho (galho, bambu, carpas) para quando o bloco sai da tela */
+    var pausa = new IntersectionObserver(function (itens) {
+      itens.forEach(function (i) { i.target.classList.toggle('longe', !i.isIntersecting); });
+    }, { rootMargin: '10% 0px' });
+    cada('[data-pausa]', function (el) { pausa.observe(el); });
+  }
+
+  /* queixas: tocar no nome abre (ou fecha) a explicação daquela queixa; só uma aberta por vez */
+  cada('.q-abre', function (b) {
+    b.addEventListener('click', function () {
+      var li = b.parentNode.parentNode, abrir = !li.classList.contains('aberta');
+      if (abrir) seguraFixo();
+      var cx = li.getBoundingClientRect(), antes = cx.top, acima = null, dentro = li.querySelector('.q-dentro');
+      cada('.q.aberta', function (o) {
+        if (o !== li && (o.compareDocumentPosition(li) & 4)) { acima = o; o.classList.add(calmo ? 'seco' : 'troca'); }
+        else if (o !== li && abrir && !calmo) { o.classList.add('troca'); setTimeout(function () { o.classList.remove('troca'); }, 900); }   /* há uma aberta acima da que foi tocada */
+        o.classList.remove('aberta'); o.querySelector('.q-abre').setAttribute('aria-expanded', 'false');
+      });
+      if (abrir) { if (!calmo) li.classList.add('troca'); li.classList.add('aberta'); b.setAttribute('aria-expanded', 'true'); }
+      if (calmo) {                                                    /* sem movimento: tudo de uma vez, com o nome tocado no lugar */
+        if (acima) {
+          var desceu = li.getBoundingClientRect().top - antes;
+          if (desceu) window.scrollBy({ top: desceu, behavior: 'instant' });
+          requestAnimationFrame(function () { cada('.q.seco', function (o) { o.classList.remove('seco'); }); });
+        }
+        if (abrir) setTimeout(function () {
+          var r = li.getBoundingClientRect(), pe = window.innerHeight - 96;   /* 96: a barra fixa de agendar */
+          if (r.top < 12) li.scrollIntoView({ block: 'start', behavior: 'auto' });
+          else if (r.bottom > pe) window.scrollBy({ top: Math.min(r.bottom - pe, r.top - 4), behavior: 'auto' });
+        }, 60);
+        return;
+      }
+      if (!abrir) { li.classList.remove('troca'); return; }
+      /* um movimento só: o nome tocado vai de onde está até onde o painel inteiro cabe acima da barra de agendar.
+         Havendo uma queixa aberta acima, ela fecha na mesma curva e a página segue o fechamento quadro a quadro:
+         o que está em cima só sobe, não vai e volta */
+      /* com o elo de WhatsApp da queixa à mostra, a barra fixa de agendar sai de cena: a queixa pode usar a tela até embaixo */
+      var F = window.innerHeight, pe = F - (temVigia ? 14 : 96);
+      li.style.setProperty('--ar', '0px');
+      var hBase = cx.height + (dentro ? dentro.scrollHeight : 0), hFinal = hBase;
+      var fechada = function (el) { var pn = el.querySelector('.q-painel'); return el.getBoundingClientRect().height - (pn ? pn.offsetHeight : 0); };   /* altura da linha fechada */
+      var cimas = [], baixos = [], viz, folga = b.getBoundingClientRect().top - cx.top + (parseFloat(getComputedStyle(b).paddingTop) || 16) - 3;   /* folga: o respiro de uma linha antes de o nome dela começar */
+      for (viz = li.previousElementSibling; viz; viz = viz.previousElementSibling) cimas.push(fechada(viz));
+      for (viz = li.nextElementSibling; viz; viz = viz.nextElementSibling) baixos.push(fechada(viz));
+      /* onde parar: o ponto que deixa menos coisa cortada ao meio. Pesa mais a queixa seguinte atravessada pelo pé da tela
+         (nome inteiro e botão cortado, por exemplo); depois a frase de cima da lista e o nome de uma queixa de cima cortados no topo.
+         Um pouco mais de respiro embaixo do botão (até 40 px) também vale, quando é o que falta para nada ficar cortado */
+      var pref = Math.max(8, Math.min(antes, pe - hBase));
+      var linhas = [], lista = li.parentNode, yLista = lista.getBoundingClientRect().top, somaCimas = 0, ic;
+      for (ic = 0; ic < cimas.length; ic++) somaCimas += cimas[ic];
+      cada('.queixas-topo h2, .queixas-topo p, .queixas .lide', function (el) {   /* cada linha de texto acima da lista: onde começa e termina, contando do topo da lista */
+        if (!el.firstChild) return;
+        var rg = document.createRange(); rg.selectNodeContents(el);
+        var rs = rg.getClientRects(), k;
+        for (k = 0; k < rs.length; k++) if (rs[k].height > 6) linhas.push([rs[k].top - yLista, rs[k].bottom - yLista]);
+      });
+      var corta = function (x, h) { return x > folga + 1.5 && x < h - folga - 4; };   /* cortado de verdade: a borda da tela passa pelo nome ou pelo botão, não só pelo respiro */
+      var custo = function (f, ar) {
+        var y = f, i, c = ar * 0.6 + Math.abs(f - pref) * (f > pref ? 0.12 : 0.05), v;
+        for (i = 0; i < cimas.length && y > 0; i++) {
+          if (y < cimas[i]) { if (corta(cimas[i] - y, cimas[i])) c += 30; break; }
+          y -= cimas[i];
+        }
+        for (y = f - somaCimas, i = 0; i < linhas.length; i++) if (y + linhas[i][0] < -3 && y + linhas[i][1] > 4) { c += 45; break; }   /* uma linha de texto fatiada pelo topo da tela */
+        if (temVigia) for (y = f + hBase + ar, i = 0; i < baixos.length; i++) {
+          v = F - y;
+          if (v <= 0) break;
+          if (v < baixos[i]) { if (v > folga + 1.5 && v < baixos[i] - 6) c += 100; break; }   /* a seguinte aparece inteira ou só o fio dela */
+          y += baixos[i];
+        }
+        return c;
+      };
+      var fim = pref, ar = 0, melhor = custo(pref, 0), cand, arC, cu, teto = Math.max(pref, pe - hBase);
+      if (melhor > 12) for (arC = 0; arC <= 44; arC += 2) for (cand = 6; cand + arC <= teto; cand++) {
+        cu = custo(cand, arC);
+        if (cu < melhor - 0.01) { melhor = cu; fim = cand; ar = arC; }
+      }
+      if (ar) { li.style.setProperty('--ar', ar + 'px'); hFinal = hBase + ar; }
+      var pa = acima && acima.querySelector('.q-painel'), h0 = pa ? pa.offsetHeight : 0, t0 = performance.now(), solto = false;
+      if (h0 < 4) pa = null;
+      var acabou = function () { if (acima) acima.classList.remove('troca'); li.classList.remove('troca'); };
+      var pn = li.querySelector('.q-painel'), hAbre = dentro ? dentro.scrollHeight : 0;
+      if (!pa && fim > antes - 1 && fim < antes + 1) { acabou(); return; }
+      var larga = function () { solto = true; };                      /* se a pessoa rolar com o dedo no meio do caminho, a página não disputa com ela */
+      window.addEventListener('touchstart', larga, { once: true, passive: true }); window.addEventListener('wheel', larga, { once: true, passive: true });
+      (function segura() {
+        if (solto) { acabou(); return; }
+        var k = Math.min(1, (performance.now() - t0) / 780), h = pa ? pa.offsetHeight : 0;
+        var e = pa ? (k < 1 || h > 0.5 ? Math.min(1, 1 - h / h0) : 1) : (pn && hAbre > 8 ? (k < 1.25 ? Math.min(1, pn.offsetHeight / hAbre) : 1) : k * k * (3 - 2 * k));   /* a página anda junto com o painel: parte devagar e chega devagar */
+        var d = li.getBoundingClientRect().top - (antes + (fim - antes) * e);
+        if (d > 0.5 || d < -0.5) window.scrollBy({ top: d, behavior: 'instant' });
+        if (pa ? (h > 0.5 && performance.now() - t0 < 1100) : (k < 1 || (pn && hAbre > 8 && pn.offsetHeight < hAbre - 0.5 && k < 1.3))) requestAnimationFrame(segura);
+        else {
+          acabou();
+          setTimeout(function () {                                    /* conferência final, para o caso de uma imagem ter mudado a altura */
+            var r = li.getBoundingClientRect();
+            if (solto) return;
+            if (r.top < Math.min(4, fim - 2.5)) window.scrollBy({ top: r.top - fim, behavior: 'smooth' });   /* acerta para o ponto combinado, sem puxar além dele */
+            else if (r.bottom > pe + 6) window.scrollBy({ top: Math.min(r.bottom - pe, r.top - 4), behavior: 'smooth' });
+          }, 120);
+        }
+      })();
+    });
+  });
+
+  cada('.faq-lista details', function (d) {
+    var tocouDuvida = -1e9, su0 = d.querySelector('summary');
+    if (su0) su0.addEventListener('click', function () { tocouDuvida = performance.now(); });
+    d.addEventListener('toggle', function () {
+      var su = d.querySelector('summary'), pr = d.querySelector('p');
+      if (performance.now() - tocouDuvida > 700) return;                /* a primeira dúvida já nasce aberta: sem toque da pessoa, a página não se mexe */
+      if (!d.open || !su || !pr) return;
+      var r = su.getBoundingClientRect(), baixo = r.bottom + pr.offsetHeight, pe = window.innerHeight - (window.matchMedia('(max-width: 899.98px)').matches ? 76 : 24);
+      if (baixo > pe) window.scrollBy({ top: Math.min(baixo - pe, r.top - 12), behavior: calmo ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* formação: os detalhes de cada item abrem e fecham por um botão só */
+  var fAbre = document.querySelector('.f-abre'), fLista = document.getElementById('formacao');
+  if (fAbre && fLista) fAbre.addEventListener('click', function () {
+    var abrir = !fLista.classList.contains('aberta');
+    fLista.classList.toggle('aberta', abrir); fAbre.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+    fAbre.firstChild.textContent = abrir ? 'Recolher os detalhes' : 'Ver a formação em detalhe';
+    var y0 = fAbre.getBoundingClientRect().top, t0 = performance.now(), solto = false;
+    var larga = function () { solto = true; };
+    window.addEventListener('touchstart', larga, { passive: true, once: true }); window.addEventListener('wheel', larga, { passive: true, once: true });
+    (function segue() {
+      if (solto) return;
+      var cx = fAbre.getBoundingClientRect(), d;
+      if (abrir) d = Math.max(0, Math.min(cx.bottom - Math.max(y0 + cx.height, window.innerHeight - 84), fLista.getBoundingClientRect().top - 8));   /* abrindo: o botão para acima da barra de agendar, sem tirar o começo da lista da tela */
+      else d = cx.top - y0;                                                                                                  /* recolhendo: o botão fica debaixo do dedo */
+      if (d < -0.5 || d > 0.5) window.scrollBy({ top: d, behavior: 'instant' });
+      if (performance.now() - t0 < 800) requestAnimationFrame(segue);
+    })();
+  });
+
+  /* galeria: as fotos passam com o dedo, ou puxando o botão laranja da linha */
+  var faixa = document.querySelector('.faixa'), pux = document.querySelector('.puxador'), arr = document.querySelector('.arrasta');
+  if (faixa && pux && arr) {
+    var puxando = false, pedidoF = false;
+    var fimF = function () { return Math.max(1, faixa.scrollWidth - faixa.clientWidth); };
+    var religa = 0;
+    var soltar = function () {                                          /* desliza até a foto mais próxima; só depois o encaixe volta */
+      if (!puxando) return;
+      puxando = false;
+      var F = faixa.getBoundingClientRect(), margem = parseFloat(getComputedStyle(faixa).scrollPaddingLeft) || 0, alvo = fimF(), menor = Math.abs(faixa.scrollLeft - alvo);
+      [].forEach.call(faixa.children, function (el) {
+        var x = Math.min(fimF(), Math.max(0, el.getBoundingClientRect().left - F.left + faixa.scrollLeft - margem)), d = Math.abs(x - faixa.scrollLeft);
+        if (d < menor) { menor = d; alvo = x; }
+      });
+      faixa.scrollTo({ left: alvo, behavior: calmo ? 'auto' : 'smooth' });
+      clearTimeout(religa); religa = setTimeout(function () { if (!puxando) faixa.classList.remove('puxando'); }, 650);
+    };
+    var cabe = function () { arr.hidden = faixa.scrollWidth - faixa.clientWidth < 8; };
+    cabe(); window.addEventListener('resize', cabe); window.addEventListener('load', cabe);
+    pux.addEventListener('input', function () {
+      clearTimeout(religa); puxando = true; faixa.classList.add('puxando'); arr.classList.add('usado');
+      faixa.scrollLeft = pux.value / 1000 * fimF();
+    });
+    pux.addEventListener('change', soltar);
+    pux.addEventListener('pointerup', soltar);
+    pux.addEventListener('touchend', soltar, { passive: true });
+    faixa.addEventListener('scroll', function () {
+      if (puxando || pedidoF) return;
+      pedidoF = true;
+      requestAnimationFrame(function () {
+        pedidoF = false;
+        pux.value = Math.round(faixa.scrollLeft / fimF() * 1000);
+        if (faixa.scrollLeft > 12) arr.classList.add('usado');
+      });
+    }, { passive: true });
+  }
+
+  var enso = document.querySelector('.enso');
+  document.addEventListener('animationend', function (e) {
+    if (e.animationName === 'pintar') e.target.classList.add('feito');
+  });
+  if (calmo) {
+    if (enso) enso.classList.add('feito');
+    cada('canvas.carpa', function (cv) {                               /* sem movimento: as carpas ficam, paradas */
+      var im = new Image(); im.alt = ''; im.className = 'enfeite carpa-parada'; im.setAttribute('aria-hidden', 'true');
+      im.src = cv.getAttribute('data-img'); cv.parentNode.replaceChild(im, cv);
+    });
+    return;
+  }
+
+  /* entradas: cada peça entra uma vez, quando chega à tela */
+  if (temVigia) {
+    raiz.classList.add('anima');
+    var entrada = new IntersectionObserver(function (itens) {
+      itens.forEach(function (i) {
+        if (!i.isIntersecting) return;
+        i.target.classList.add('visto');
+        entrada.unobserve(i.target);
+      });
+    }, { rootMargin: '0px 0px -2% 0px', threshold: 0.02 });
+    cada('h2[data-rev]', function (h) {
+      var dentro = document.createElement('span'); dentro.className = 'h2-dentro';
+      while (h.firstChild) dentro.appendChild(h.firstChild);
+      h.appendChild(dentro);
+    });
+    cada('[data-rev]', function (el) { entrada.observe(el); });
+    /* as fotos da galeria presa carregam um pouco antes de a pessoa chegar nela */
+    var perto = new IntersectionObserver(function (itens) {
+      if (!itens.some(function (i) { return i.isIntersecting; })) return;
+      cada('.faixa img', function (im) { im.loading = 'eager'; });
+      perto.disconnect();
+    }, { rootMargin: '150% 0px' });
+    cada('.passeio', function (el) { perto.observe(el); });
+    var pronto2 = new IntersectionObserver(function (itens) {
+      itens.forEach(function (i) {
+        if (!i.isIntersecting) return;
+        pronto2.unobserve(i.target);
+        [].forEach.call(i.target.querySelectorAll('img'), function (im) { im.loading = 'eager'; if (im.decode) im.decode().catch(function () {}); });
+      });
+    }, { rootMargin: '130% 0px' });
+    cada('.queixas, .medico, .primeira, .avaliacoes, .faq, .fechamento', function (el) { pronto2.observe(el); });
+  }
+
+  /* profundidade na primeira tela: o galho (perto) anda mais, o círculo um pouco, a pintura (longe) quase nada */
+  var camadas = [].map.call(document.querySelectorAll('[data-camada]'), function (el) {
+    return { el: el, f: parseFloat(el.getAttribute('data-camada')) };
+  });
+  var rolagem = 0, mx = 0, my = 0, ax = 0, ay = 0, pedido = false;
+  var palco = document.querySelector('.palco'), aro = document.querySelector('.aro');
+  var estreita = window.matchMedia('(max-width: 899.98px)');
+  var temLinha = window.CSS && CSS.supports && CSS.supports('animation-timeline: view()');
+  var presa = false, limite = secao.offsetHeight;
+
+  /* no telefone, com a primeira tela presa, quem move as camadas é o CSS; aqui só se mede quanto o retrato tem de subir */
+  function medir() {
+    presa = false;   /* desde a versão 6 a primeira tela não fica mais presa */
+    limite = secao.offsetHeight;
+    if (!presa) { palco.style.removeProperty('--sobe'); return; }
+    for (var i = 0; i < camadas.length; i++) camadas[i].el.style.transform = '';
+    palco.style.setProperty('--sobe', Math.max(0, Math.round(aro.offsetTop - palco.clientHeight * 0.115)) + 'px');
+  }
+  medir();
+  window.addEventListener('resize', medir);
+  window.addEventListener('load', medir);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(medir);
+
+  function desenhar() {
+    pedido = false;
+    ax += (mx - ax) * 0.08; ay += (my - ay) * 0.08;
+    for (var i = 0; i < camadas.length; i++) {
+      var c = camadas[i];
+      var f = c.el === aro && estreita.matches ? 0 : c.f;
+      var y = -rolagem * f + ay * f * 46;
+      var x = ax * f * 60;
+      c.el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)';
+    }
+    if (Math.abs(mx - ax) > 0.002 || Math.abs(my - ay) > 0.002) pedir();
+  }
+  function pedir() { if (!pedido) { pedido = true; requestAnimationFrame(desenhar); } }
+
+  window.addEventListener('scroll', function () {
+    if (presa) return;
+    var nova = Math.min(window.scrollY, limite);
+    if (nova === rolagem) return;   /* já passou da primeira tela: nada a mexer */
+    rolagem = nova;
+    pedir();
+  }, { passive: true });
+
+  /* ===== bichos (carpas e garças): um relógio só, que anda apenas enquanto algum deles está na tela ===== */
+  var TAU = Math.PI * 2, bichos = [], rodando = false, antes = 0, energia = 0, ultimoY = window.pageYOffset;
+  var sorte = function (a, b) { return a + Math.random() * (b - a); };
+  var andar = function (dt, t) {
+    energia *= Math.exp(-dt * 1.5);                    /* o impulso que a rolagem dá vai sumindo aos poucos */
+    var vivo = false;
+    for (var i = 0; i < bichos.length; i++) if (bichos[i].visto) { bichos[i].passo(dt, t); vivo = true; }
+    return vivo;
+  };
+  var quadro = function (agora) {
+    var dt = Math.min(0.05, Math.max(0.001, (agora - antes) / 1000)); antes = agora;
+    if (andar(dt, agora / 1000)) requestAnimationFrame(quadro); else rodando = false;
+  };
+  var acordar = function () { if (!rodando) { rodando = true; antes = performance.now(); requestAnimationFrame(quadro); } };
+  window.tungPasso = function (seg) { for (var t = 0; t < seg; t += 1 / 60) andar(1 / 60, performance.now() / 1000 + t); };   /* só para testes */
+  window.addEventListener('scroll', function () {
+    var y = window.pageYOffset;
+    energia = Math.min(2.6, energia + Math.abs(y - ultimoY) / window.innerHeight * 5); ultimoY = y;
+  }, { passive: true });
+  var vigiar = function (el, grupo) {
+    grupo.forEach(function (b) { bichos.push(b); });
+    new IntersectionObserver(function (itens) {
+      var v = itens[0].isIntersecting;
+      grupo.forEach(function (b) { if (v) b.medir(); b.visto = v; });
+      if (v) acordar();
+    }, { rootMargin: '60px 0px' }).observe(el);
+  };
+  window.addEventListener('resize', function () { bichos.forEach(function (b) { if (b.visto) b.medir(); }); });
+
+  /* garças: voam sozinhas, devagar, batendo as asas e planando; quando a página rola (para baixo ou para cima)
+     ganham impulso: avançam e batem as asas mais depressa, e vão desacelerando depois que o dedo para */
+  var novaGarca = function (el, n, inicio) {
+    var ceu = el.offsetParent || el.parentNode, a = el.children[0], b = el.children[1];
+    var g = { visto: false, p: inicio[n] || 0, fase: sorte(0, TAU), amp: 2.5, centro: 2.5, plana: 0, batidas: 0, ciclo: 3,
+              dur: ceu.tungDur || (ceu.tungDur = sorte(28, 32)), tam: [1, 0.84, 0.68][n] || 1, espera: 0, semente: sorte(0, 9), q: -1, W: 0, w: 0, sobe: 0 };
+    g.medir = function () { g.w = el.offsetWidth; g.W = ceu.clientWidth; g.sobe = Math.min(ceu.clientHeight * 0.3, 60, ceu.classList.contains('lago') ? Math.max(6, el.offsetTop - 12) : 1e9); };   /* no lago do fim a moldura corta: a garça não sobe além dela */
+    g.passo = function (dt, t) {
+      if (!g.w) return;
+      if (g.espera > 0) { g.espera -= dt; if (g.espera > 0) return; g.p = 0; }
+      g.p += dt * (1 + energia * 1.6) / g.dur;
+      if (g.p >= 1) g.espera = 3;                        /* saiu pela direita: daqui a pouco volta pela esquerda, na mesma formação */
+      var calmaria = energia < 0.12;
+      if (g.plana > 0) { g.plana -= dt; if (!calmaria) g.plana = 0; if (g.plana <= 0) g.batidas = 0; }
+      var k = 1 - Math.exp(-dt * 3);
+      g.amp += ((g.plana > 0 ? 0 : 2.5) - g.amp) * k;          /* planando, as asas param… */
+      g.centro += ((g.plana > 0 ? 2 : 2.5) - g.centro) * k;    /* …abertas, um pouco acima do corpo, num desenho só */
+      var f0 = g.fase; g.fase += dt * TAU * (0.78 + Math.min(energia, 2) * 0.5);
+      if (Math.floor(g.fase / TAU) > Math.floor(f0 / TAU) && ++g.batidas >= g.ciclo && calmaria && g.plana <= 0) {
+        g.plana = sorte(1.4, 2.8); g.ciclo = 2 + Math.floor(sorte(0, 3));
+      }
+      var asa = g.centro - g.amp * Math.cos(g.fase + 0.28 * Math.sin(g.fase));   /* 0 = asas no alto, 5 = asas embaixo */
+      asa = Math.max(0, Math.min(4.999, asa));
+      var i = Math.floor(asa), fr = asa - i;
+      if (i !== g.q) { g.q = i; a.style.backgroundPosition = i * 20 + '% 0'; b.style.backgroundPosition = (i + 1) * 20 + '% 0'; }
+      var jan = i === 2 ? 0.02 : 0.2, m = Math.max(0, Math.min(1, (fr - 0.5 + jan) / (2 * jan)));   /* a passagem ocupa só o meio do intervalo */
+      m = m * m * (3 - 2 * m);
+      a.style.opacity = (m < 0.5 ? 1 : 2 - 2 * m).toFixed(2); b.style.opacity = (m < 0.5 ? 2 * m : 1).toFixed(2);   /* o corpo nunca fica transparente: primeiro o desenho novo aparece, depois o velho some */
+      var x = -1.2 * g.w + g.p * (g.W + 2.4 * g.w);
+      var y = -g.p * g.sobe + Math.sin(t * 0.55 + g.semente) * 5 - Math.sin(g.fase) * g.amp * 1.1;   /* o corpo sobe um pouco quando as asas descem */
+      el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) scale(' + g.tam + ')';
+    };
+    return g;
+  };
+  if (temVigia) [].forEach.call(document.querySelectorAll('.garcas, .lago, .cena'), function (ceu) {
+    var inicio = ceu.classList.contains('cena') ? [-0.12] : [0.3, 0.06, -0.2];
+    var grupo = [].map.call(ceu.querySelectorAll('.ave'), function (el, n) { return novaGarca(el, n, inicio); });
+    if (grupo.length) vigiar(ceu, grupo);
+  });
+
+  /* o lago: cada carpa é um desenho reto que o script fatia e desenha de novo a cada instante, deslocando as fatias
+     numa onda que corre da cabeça para a cauda. Ela escolhe um ponto da água livre, vira devagar e nada até lá;
+     onde o dedo toca nasce uma onda, e a carpa mais próxima vai ver o que é */
+  var lago = document.querySelector('.experiencia');
+  if (lago) {
+    var zonas = [], carpas = [];
+    var medirLago = function () {
+      var L = lago.getBoundingClientRect();
+      zonas = [].map.call(lago.querySelectorAll('h2, .exp-texto, .passeio'), function (e) {
+        var r = e.getBoundingClientRect();     /* a caixa do título, não as letras: elas ainda podem estar na animação de entrada */
+        return { l: r.left - L.left, r: r.right - L.left, t: r.top - L.top, b: r.bottom - L.top };
+      });
+    };
+    var novaCarpa = function (cv, n) {
+      var ctx = cv.getContext('2d'), img = new Image(), pronto = false, prop = 0.38;
+      var c = { visto: false, x: 0, y: 0, rumo: 0, vel: 0, giro: 0, fase: sorte(0, TAU), alvo: null, pressa: 0, descanso: 0, idade: 0, L: 0 };
+      img.onload = function () { pronto = true; prop = img.naturalHeight / img.naturalWidth; if (c.L) { c.L = 0; c.medir(); } };
+      img.src = cv.getAttribute('data-img');
+      c.medir = function () {
+        medirLago();
+        var W = lago.clientWidth, L = Math.round(Math.max(96, Math.min(178, W * (n ? 0.27 : 0.31))));
+        /* as carpas vivem na faixa de água livre acima do título: nunca passam por cima do texto nem das fotos */
+        var topo = zonas.length ? zonas[0].t : 190;
+        c.yA = L * 0.34; c.yB = Math.max(c.yA + 24, topo - L * 0.62); c.fundo = topo - 30;   /* c.fundo: até onde a ponta do peixe pode chegar */
+        if (L === c.L) return;
+        c.L = L; c.cw = L; c.ch = Math.round(L * prop + L * 0.5);       /* folga em cima e embaixo para o corpo ondular */
+        c.W = W; c.dpr = Math.min(window.devicePixelRatio || 1, 3);
+        cv.width = Math.round(c.cw * c.dpr); cv.height = Math.round(c.ch * c.dpr);
+        cv.style.width = c.cw + 'px'; cv.style.height = c.ch + 'px';
+        c.cruzeiro = Math.max(17, Math.min(34, W * 0.05));              /* pontos por segundo: devagar */
+        if (!c.inicio) {
+          c.inicio = 1;
+          if (n) { c.x = -L; c.y = c.yA + (c.yB - c.yA) * 0.85; c.rumo = 0.06; } else { c.x = W * 0.84; c.y = c.yA + (c.yB - c.yA) * 0.92; c.rumo = Math.PI * 1.02; }
+        }
+      };
+      c.novoAlvo = function () {
+        var W = lago.clientWidth, L = c.L, x, y, k = 0, par = carpas[n ? 0 : 1];
+        var podeSair = par && par.L && par.x > W * 0.15 && par.x < W * 0.85 && (!par.alvo || (par.alvo.x > 0 && par.alvo.x < W));   /* só uma sai de cena por vez */
+        do {
+          x = podeSair && Math.random() < 0.1 ? (Math.random() < 0.5 ? -L * 0.54 : W + L * 0.54) : sorte(L * 0.55, W - L * 0.55);   /* às vezes sai de cena por um lado e volta logo */
+          var meio = (c.yA + c.yB) / 2;                                 /* cada uma tem a sua metade preferida da água: cruzam-se menos */
+          y = Math.random() < 0.82 ? (n ? sorte(meio + 10, Math.max(meio + 12, c.yB - L * 0.04)) : sorte(c.yA + L * 0.06, Math.max(c.yA + L * 0.08, meio - 10)))
+            : sorte(c.yA + L * 0.1, Math.max(c.yA + L * 0.12, c.yB - L * 0.1));
+          k++;
+          var ocupado = par && par.L && (Math.abs(x - par.x) < L * 1.25 && Math.abs(y - par.y) < L * 0.5 || par.alvo && Math.abs(x - par.alvo.x) < L * 1.25 && Math.abs(y - par.alvo.y) < L * 0.5);
+        } while (k < 9 && (Math.abs(x - c.x) < L * 1.2 || ocupado));  /* um destino que valha a viagem, e longe de onde a outra está ou vai parar */
+        c.alvo = { x: x, y: y }; c.idade = 0; c.pressa = 0;
+      };
+      c.passo = function (dt, t) {
+        if (!pronto || !c.L) return;
+        if (!c.alvo) c.novoAlvo();
+        c.folga = (c.folga || 0) - dt; c.foge = (c.foge || 0) - dt;
+        for (var j = 0; j < carpas.length; j++) {                       /* duas carpas não ficam uma por cima da outra: a que não tem pressa dá lugar */
+          var outra = carpas[j];
+          if (outra !== c && outra.L && !c.pressa && c.folga <= 0 && (outra.pressa || j < n) &&
+              (outra.x - c.x) * (outra.x - c.x) + (outra.y - c.y) * (outra.y - c.y) < c.L * c.L * (outra.pressa ? 1.7 : 1.1)) {
+            var Wl = lago.clientWidth, lado = (outra.pressa && outra.alvo ? outra.alvo.x : outra.x) < Wl * 0.5;
+            c.alvo = { x: lado ? sorte(Wl * 0.62, Wl - c.L * 0.5) : sorte(c.L * 0.5, Wl * 0.38), y: outra.y < (c.yA + c.yB) / 2 ? c.yB - c.L * 0.1 : c.yA + c.L * 0.1 };
+            c.descanso = 0; c.idade = 0; c.folga = 3; c.foge = 3.5;      /* sai de perto num impulso, como peixe que se assusta */
+          }
+        }
+        var afasta = 0, ladoY = 0, par = carpas[n ? 0 : 1];                /* perto demais da outra: cada uma vai para o seu lado da faixa */
+        var raia = null, fundo2 = 0;
+        if (par && par.L) {
+          var ex = (c.x - par.x) / (c.L * 1.3), ey = (c.y - par.y) / (c.L * 0.7), ee = Math.sqrt(ex * ex + ey * ey);
+          if (ee < 1.15 && c.descanso > 0.3 && !c.pressa && (n === 1 || !(par.descanso > 0))) { c.descanso = 0; c.novoAlvo(); }   /* não descansa encostada na outra: segue viagem */
+          c.junto = ee < 0.85 ? (c.junto || 0) + dt : 0;
+          if (c.junto > 1.4 && !c.pressa) {                             /* juntas há tempo demais: cada uma segue para o seu lado, sem passar pela outra */
+            var esq = c.x < par.x || (c.x === par.x && n === 0);
+            c.alvo = { x: esq ? sorte(c.L * 0.45, Math.max(c.L * 0.5, c.W * 0.3)) : sorte(Math.min(c.W - c.L * 0.5, c.W * 0.7), c.W - c.L * 0.45), y: n ? c.yB - c.L * 0.08 : c.yA + c.L * 0.08 };
+            c.descanso = 0; c.idade = 0; c.folga = 3; c.foge = 2.4; c.junto = 0;
+          }
+          if (n === 0 && (c.x - par.x) * (c.x - par.x) + (c.y - par.y) * (c.y - par.y) < (c.L + par.L) * (c.L + par.L) * 0.3) {
+            var ca = Math.cos(c.rumo), sa = Math.sin(c.rumo), cb = Math.cos(par.rumo), sb = Math.sin(par.rumo), ia, ib, qx, qy, perto2 = 1e9;
+            for (ia = -2; ia <= 2; ia++) for (ib = -2; ib <= 2; ib++) { qx = c.x + ca * ia * c.L * 0.2 - par.x - cb * ib * par.L * 0.2; qy = c.y + sa * ia * c.L * 0.2 - par.y - sb * ib * par.L * 0.2; perto2 = Math.min(perto2, qx * qx + qy * qy); }
+            fundo2 = perto2 < c.L * c.L * 0.1 ? 1 : 0;
+          }                    /* ao cruzar, a de baixo afunda: fica menor e mais escura */
+          if (Math.abs(c.x - par.x) < c.L * 2.8) {                      /* vão se cruzar: a de cima passa por cima, a de baixo por baixo */
+            if (!c.lado || Math.abs(c.y - par.y) > 14) c.lado = c.y === par.y ? (n ? 1 : -1) : (c.y > par.y ? 1 : -1);
+            ladoY = c.lado;
+            if (!c.pressa) raia = ladoY > 0 ? c.yB : c.yA + c.L * 0.04;
+            if (ee < 1.3) afasta = Math.min(1, (1.3 - ee) * 1.5) * (c.pressa ? 0.3 : 1);
+          } else c.lado = 0;
+        }
+        var dx = c.alvo.x - c.x, dy = c.alvo.y - c.y, dist = Math.sqrt(dx * dx + dy * dy), velAlvo, giroAlvo;
+        if (raia !== null) { dy = raia - c.y; if (Math.abs(dx) < c.L * 0.3) dist = Math.abs(dx); }
+        c.idade += dt;
+        if (c.descanso > 0) {                                           /* chegou: fica um pouco quase parada, derivando */
+          c.descanso -= dt; velAlvo = c.cruzeiro * 0.2; giroAlvo = Math.sin(t * 0.45 + n * 2.1) * 0.14;
+          if (c.descanso <= 0) c.novoAlvo();
+        } else {
+          /* a curva tem raio: quanto mais devagar, mais aberta (peixe não gira parado no lugar) */
+          var raio = c.pressa ? Math.max(0.14, Math.min(0.36, dist / (c.L * 2.6))) : Math.max(0.16, Math.min(0.52, dist / (c.L * 2.2)));   /* perto do destino a curva fecha, para chegar em vez de ficar rodeando */
+          var foraCena = c.x < -c.L * 0.45 || c.x > c.W + c.L * 0.45;         /* escondida além da margem: faz a volta depressa */
+          var giroMax = foraCena ? 1.7 : Math.max(0.16, Math.min(c.pressa ? 1.4 : c.foge > 0 ? 1.1 : 0.6, c.vel / (c.L * raio))), dif = Math.atan2(dy, dx) - c.rumo;
+          dif = Math.atan2(Math.sin(dif), Math.cos(dif));               /* vira pelo lado mais curto */
+          giroAlvo = Math.max(-giroMax, Math.min(giroMax, dif * 1.5));
+          velAlvo = c.cruzeiro * (c.pressa ? 2.1 : c.foge > 0 || foraCena ? 1.9 : 1) * Math.max(foraCena ? 1 : 0.3, Math.min(1, dist / (c.L * 0.9)));   /* desacelera ao chegar */
+          if (dist < c.L * 0.3 || c.idade > 34) {
+            if (c.pressa && !c.semGota) agua.gota(c.x + Math.cos(c.rumo) * c.L * 0.44, c.y + Math.sin(c.rumo) * c.L * 0.44, 0.5);   /* chegou: o focinho toca a superfície */
+            c.descanso = c.x < 0 || c.x > c.W ? 0.3 : sorte(1.2, 3.6); c.pressa = 0;   /* fora de cena não se demora */
+          }
+          /* chegando à margem de cima ou à beira do texto, vira de volta para a água */
+          var bico = c.y + Math.abs(Math.sin(c.rumo)) * c.L * 0.5;      /* a ponta mais baixa do peixe */
+          var sai = c.y < c.yA && Math.sin(c.rumo) < 0.2 ? 1 : (c.y > c.yB || bico > c.fundo) && Math.sin(c.rumo) > -0.2 ? -1 : 0;
+          if (sai) giroAlvo = sai * (Math.cos(c.rumo) >= 0 ? 1 : -1) * Math.max(giroMax, 1);
+        }
+        if (afasta) giroAlvo += ladoY * (Math.cos(c.rumo) >= 0 ? 1 : -1) * afasta * 0.8;
+        c.giro += (giroAlvo - c.giro) * (1 - Math.exp(-dt * 2.4));
+        c.vel += (velAlvo - c.vel) * (1 - Math.exp(-dt * 1.1));
+        c.rumo += c.giro * dt;
+        var impulso = 1 + 0.16 * Math.sin(c.fase * 2);                  /* avança um pouco mais a cada batida da cauda */
+        c.x += Math.cos(c.rumo) * c.vel * impulso * dt; c.y += Math.sin(c.rumo) * c.vel * impulso * dt;
+        if (afasta) {
+          var ny = c.y + ladoY * afasta * 50 * dt;                        /* só empurra enquanto há água para onde ir; nunca puxa de volta num salto. Medido em 22/12: com empurrão menor (11 a 34) elas passam a encostar de 3 a 7 vezes mais */                        /* só empurra enquanto há água para onde ir; nunca puxa de volta num salto */
+          if (ladoY > 0 ? ny <= c.yB + c.L * 0.04 : ny >= c.yA - c.L * 0.08) c.y = ny;
+          if (Math.abs(c.x - par.x) < c.L * 0.5) c.x += (c.x >= par.x ? 1 : -1) * afasta * 16 * dt;
+        }
+        var bal = agua.onda(c.x, c.y);                                  /* a onda que passa embala a carpa */
+        if (bal > 0.02) { c.x += agua.bx * 8 * dt; c.y += agua.by * 8 * dt; }
+        c.sobe = (c.sobe || 0) + (Math.min(1, bal) - (c.sobe || 0)) * (1 - Math.exp(-dt * 5));
+        c.x = Math.max(-c.L * 0.68, Math.min(c.W + c.L * 0.68, c.x));     /* nunca vai longe da margem */
+        var passou = c.y + Math.abs(Math.sin(c.rumo)) * c.L * 0.5 - c.fundo;
+        if (passou > 0) c.y -= passou * Math.min(1, dt * 7);             /* a ponta nunca entra no título */
+        var subiu = 10 - (c.y - Math.abs(Math.sin(c.rumo)) * c.L * 0.5);
+        if (subiu > 0) c.y += subiu * Math.min(1, dt * 7);               /* nem sobe na serra */
+        c.fundura = (c.fundura || 0) + (fundo2 - (c.fundura || 0)) * (1 - Math.exp(-dt * 2.2));
+        var op = (0.97 - 0.27 * c.fundura).toFixed(2);
+        if (op !== c.op) { c.op = op; cv.style.opacity = op; }
+        c.fase += dt * TAU * (0.42 + c.vel / (c.L * 0.36));             /* cauda mais lenta quando nada devagar */
+        var forca = 0.5 + Math.min(1, c.vel / (c.cruzeiro * 1.6)) * 0.6 + bal * 0.45;
+        var A = c.L * 0.095 * forca, curva = Math.max(-1, Math.min(1, c.giro / 1.2)) * c.L * 0.16;   /* o corpo se curva para o lado da virada */
+        var N = 84, fw = img.naturalWidth / N, ih = img.naturalHeight, dw = c.cw / N, alt = c.cw * prop, y0 = (c.ch - alt) / 2;
+        ctx.setTransform(c.dpr, 0, 0, c.dpr, 0, 0); ctx.clearRect(0, 0, c.cw, c.ch);
+        var temOnda = agua.viva(), cr = Math.cos(c.rumo), sr = Math.sin(c.rumo), lx, lev, ha;
+        for (var i = 0; i < N; i++) {
+          var s = 1 - (i + 0.5) / N;                                    /* 0 na cabeça, 1 na ponta da cauda */
+          var d = (0.035 + 0.965 * Math.pow(s, 1.7)) * A * Math.sin(c.fase - s * 5.4) + curva * s * s;
+          if (temOnda) {                                                /* a onda que passa por cima dobra a imagem do peixe, como lente */
+            lx = (i + 0.5) * dw - c.cw / 2; agua.dobra(c.x + cr * lx - sr * d, c.y + sr * lx + cr * d);
+            if (agua.lv > 0.012) {
+              lev = Math.min(1, agua.lv); ha = alt * (1 + 0.085 * lev);
+              ctx.drawImage(img, i * fw, 0, fw, ih, i * dw, y0 + d + (agua.ry * cr - agua.rx * sr) * 5.5 - (ha - alt) / 2, dw + 0.5, ha);
+              continue;
+            }
+          }
+          ctx.drawImage(img, i * fw, 0, fw, ih, i * dw, y0 + d, dw + 0.5, alt);
+        }
+        cv.style.transform = 'translate3d(' + (c.x - c.cw / 2).toFixed(1) + 'px,' + (c.y - c.ch / 2).toFixed(1) + 'px,0) rotate(' + c.rumo.toFixed(3) + 'rad) scale(' + (1 - 0.095 * c.fundura + 0.045 * c.sobe).toFixed(3) + ')';
+      };
+      return c;
+    };
+    /* a água: cada toque é uma gota. Dela nascem três cristas, cada uma mais fraca que a anterior, que se afastam
+       devagar e somem. A crista não é um círculo fechado: brilha do lado de onde vem a luz (no alto, à esquerda),
+       quase some do lado oposto e tem o contorno levemente irregular, como onda de verdade. Vive só na faixa de
+       água livre, acima do título, e se desfaz antes de chegar às letras. Água parada não desenha nada. */
+    var agua = (function () {
+      var cv = document.createElement('canvas'); cv.className = 'enfeite agua'; cv.setAttribute('aria-hidden', 'true');
+      lago.insertBefore(cv, lago.querySelector('.carpa') || lago.querySelector('.miolo'));   /* por baixo das carpas */
+      var cv2 = document.createElement('canvas'), ultima = lago.querySelectorAll('.carpa'); cv2.className = 'enfeite agua agua-cima'; cv2.setAttribute('aria-hidden', 'true');
+      ultima = ultima.length ? ultima[ultima.length - 1] : cv; lago.insertBefore(cv2, ultima.nextSibling);   /* e uma cópia fraca por cima delas */
+      var ctx2 = cv2.getContext('2d');
+      var caixa = function (r) { var x0 = Math.max(0, Math.floor(r[0] * esc) - 1), y0 = Math.max(0, Math.floor(r[1] * esc) - 1); return [x0, y0, Math.min(cv.width, Math.ceil(r[2] * esc) + 1) - x0, Math.min(cv.height, Math.ceil(r[3] * esc) + 1) - y0]; };
+      var ctx = cv.getContext('2d'), W = 0, H = 0, esc = 1, vel = 56, gotas = [], sujo = null, o = { visto: false, bx: 0, by: 0, alto: 190 };
+      var VIDA = 3.9, ATRASO = 0.56, PESOS = [1, 0.3], mt = 0, dcx = 0, dmeia = 50, LX = -0.82, LY = -0.57, NP = 26, px = [], py = [];
+      o.medir = function () {
+        medirLago();
+        W = lago.clientWidth; H = Math.max(120, Math.round((zonas.length ? zonas[0].t : 190) - 2)); o.alto = H; vel = W > 900 ? 66 : 48;
+        esc = Math.min(window.devicePixelRatio || 1, 3, Math.sqrt(2.4e6 / (W * H)));          /* nítido, sem tela grande demais */
+        var w = Math.round(W * esc), h = Math.round(H * esc);
+        if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; cv.style.height = H + 'px'; cv2.width = w; cv2.height = h; cv2.style.height = H + 'px'; sujo = null; }
+        mt = 0; cv.style.setProperty('--mt', '0px');
+        if (dica) { dica.style.top = Math.max(0, H - 24) + 'px'; dcx = dica.offsetLeft + dica.offsetWidth / 2; dmeia = Math.min(60, dica.offsetWidth / 2); }   /* a dica fica na beira da água, logo acima do título */
+      };
+      o.livre = function () { mt = 0; cv.style.setProperty('--mt', '0px'); };
+      o.gota = function (x, y, forca) {
+        if (!W || y > H + 12) return;
+        y = Math.max(mt + 26, Math.min(H - 52, y));                     /* a gota cai sempre dentro da água */
+        var j, g0;
+        if (!forca || forca >= 1) {                                    /* toque da pessoa */
+          for (j = gotas.length - 1; j >= 0; j--) if (gotas[j].f >= 1 && gotas[j].t < 0.26) return;   /* colado no anterior (rajada): a mesma onda responde pelos dois */
+        } else {                                                       /* focinho da carpa */
+          for (j = gotas.length - 1; j >= 0; j--) { g0 = gotas[j]; if (g0.f >= 1 && !g0.some && g0.t < 2.4 && (g0.x - x) * (g0.x - x) + (g0.y - y) * (g0.y - y) < 4900) return; }   /* não abre outra onda dentro da onda do toque, que ainda está na água */
+        }
+        var vivas = 0, velha = null;
+        for (var i = 0; i < gotas.length; i++) if (!gotas[i].some) { vivas++; if (!velha) velha = gotas[i]; }
+        if (vivas >= 2 && velha) velha.some = 1;                        /* muitos toques seguidos: a onda mais antiga se apaga para dar lugar */
+        /* lim: quanta água há em volta. Perto da margem ou do título a onda é menor e some por si, em vez de aparecer cortada */
+        gotas.push({ x: x, y: y, t: 0, f: forca || 1, m: 1, p1: sorte(0, TAU), p2: sorte(0, TAU), lim: Math.max(30, Math.min(y - mt - 6, H - 28 - y)) });
+      };
+      var raio = function (g, t) { return 4 + vel * (0.6 + 0.4 * g.f) * t * (1 - 0.2 * t / VIDA); };
+      o.onda = function (x, y) {                                        /* quanto de crista está passando por este ponto (0 a 1); o.bx, o.by: para onde ela empurra */
+        var soma = 0, i, n, g, t, d, q, v;
+        o.bx = 0; o.by = 0;
+        for (i = 0; i < gotas.length; i++) {
+          g = gotas[i]; d = Math.sqrt((x - g.x) * (x - g.x) + (y - g.y) * (y - g.y));
+          for (n = 0; n < PESOS.length; n++) {
+            t = g.t - n * ATRASO; if (t <= 0.1 || t >= VIDA) continue;
+            q = (d - raio(g, t)) / 12; if (q > 2 || q < -2) continue;
+            v = PESOS[n] * g.m * g.f * (1 - t / VIDA) * Math.exp(-q * q);
+            soma += v; if (d > 1) { o.bx += (x - g.x) / d * v; o.by += (y - g.y) / d * v; }
+          }
+        }
+        return Math.min(1, soma);
+      };
+      o.viva = function () { return gotas.length; };
+      o.dobra = function (x, y) {                                       /* refração: quanto a crista levanta este ponto (o.lv) e para onde desloca o que está embaixo (o.rx, o.ry) */
+        var i, n, g, t, d, q, e, r;
+        o.lv = 0; o.rx = 0; o.ry = 0;
+        for (i = 0; i < gotas.length; i++) {
+          g = gotas[i]; d = Math.sqrt((x - g.x) * (x - g.x) + (y - g.y) * (y - g.y));
+          for (n = (g.f < 0.7 ? 1 : PESOS.length) - 1; n >= 0; n--) {
+            t = g.t - n * ATRASO; if (t <= 0.05 || t >= VIDA) continue;
+            r = raio(g, t); q = (d - r) / 7.5; if (q > 2.3 || q < -2.3) continue;
+            e = PESOS[n] * g.m * Math.min(1, g.f * 1.15) * Math.pow(1 - t / VIDA, 1.2) * Math.max(0, Math.min(1, 1 - (r - g.lim) / 88)) * Math.exp(-q * q);
+            o.lv += e;
+            if (d > 1) { e *= -1.7 * q; o.rx += (x - g.x) / d * e; o.ry += (y - g.y) / d * e; }
+          }
+        }
+      };
+      var anel = function (g, t, peso, n) {
+        if (t <= 0 || t >= VIDA) return;
+        var k = t / VIDA, r = raio(g, t), i, th, rr, j;
+        var a = peso * g.m * Math.min(1, g.f * 1.15) * Math.pow(1 - k, 1.2) * Math.min(1, t / 0.14);
+        a *= Math.max(0, Math.min(1, 1 - (r - g.lim) / 88));
+        if (a < 0.012) return;
+        var amp = 0.7 + r * 0.03;                                    /* o contorno ondula só um pouco: quase redondo, sem ser círculo de compasso */
+        for (i = 0; i < NP; i++) {
+          th = i / NP * TAU; rr = r + amp * (0.62 * Math.sin(2 * th + g.p1 + n * 1.7 + t * 0.5) + 0.45 * Math.sin(3 * th + g.p2 - t * 0.8) + 0.2 * Math.sin(5 * th + g.p1 * 2 + t));
+          px[i] = g.x + Math.cos(th) * rr; py[i] = g.y + Math.sin(th) * rr;
+        }
+        ctx.beginPath(); ctx.moveTo((px[NP - 1] + px[0]) / 2, (py[NP - 1] + py[0]) / 2);
+        for (i = 0; i < NP; i++) { j = (i + 1) % NP; ctx.quadraticCurveTo(px[i], py[i], (px[i] + px[j]) / 2, (py[i] + py[j]) / 2); }
+        ctx.closePath();
+        /* ao longo do eixo da luz: 0 = lado da sombra, 1 = lado da luz */
+        var x0 = g.x - LX * r, y0 = g.y - LY * r, x1 = g.x + LX * r, y1 = g.y + LY * r, gs = ctx.createLinearGradient(x0, y0, x1, y1), gl = ctx.createLinearGradient(x0, y0, x1, y1);
+        gs.addColorStop(0, 'rgba(8,11,4,0.2)'); gs.addColorStop(0.36, 'rgba(8,11,4,0.16)'); gs.addColorStop(1, 'rgba(8,11,4,0.52)');
+        gl.addColorStop(0, 'rgba(244,238,222,0.1)'); gl.addColorStop(0.3, 'rgba(244,238,222,0.11)'); gl.addColorStop(0.56, 'rgba(244,238,222,0.27)');
+        gl.addColorStop(0.85, 'rgba(244,238,222,0.86)'); gl.addColorStop(1, 'rgba(244,238,222,1)');   /* do lado oposto à luz a crista continua, bem mais fraca: o anel fecha */
+        var lw = Math.min(1, 0.3 + r / 42);                             /* onda ainda pequena: faixa mais estreita, para não empastar */
+        ctx.translate(-LX * 4, -LY * 4);                            /* a sombra cai do lado de dentro da crista, larga e fraca: dá o relevo sem virar contorno */
+        ctx.globalAlpha = Math.min(1, a * 0.9); ctx.lineWidth = (5 + 2.5 * k) * lw; ctx.strokeStyle = gs; ctx.stroke();
+        ctx.translate(LX * 4, LY * 4);
+        ctx.strokeStyle = gl;                                           /* a crista é uma faixa de luz macia e larga, sem fio no meio */
+        for (var cam = 0; cam < 8; cam++) {                             /* oito camadas finas: o brilho cresce para o meio sem degrau */
+          ctx.globalAlpha = Math.min(1, a * (0.066 + 0.012 * cam)); ctx.lineWidth = (6.6 - cam * 0.74) * (1 + 0.3 * k) * lw; ctx.stroke();
+        }
+        ctx.globalAlpha = 1;
+      };
+      o.passo = function (dt) {
+        var i, g, c, n;
+        if (dicaViva) {                                                 /* a dica dá passagem: some enquanto uma carpa nada por ela */
+          var perto = 1, hy = dica.offsetTop + 12, cs, sn, ddx, ddy;
+          for (i = 0; i < carpas.length; i++) {
+            c = carpas[i]; if (!c.L) continue;
+            cs = Math.abs(Math.cos(c.rumo)); sn = Math.abs(Math.sin(c.rumo));
+            ddx = Math.max(0, Math.abs(c.x - dcx) - dmeia - c.L * (0.5 * cs + 0.17 * sn));
+            ddy = Math.max(0, Math.abs(c.y - hy) - 11 - c.L * (0.5 * sn + 0.17 * cs));
+            perto = Math.min(perto, Math.sqrt(ddx * ddx + ddy * ddy) / 26);
+          }
+          perto = Math.round(perto * 16) / 20;                          /* de 0 a 0,8 */
+          if (perto !== dicaOp) { dicaOp = perto; dica.style.opacity = perto; }
+        }
+        if (!W || (!gotas.length && !sujo)) return;                     /* água parada não gasta conta nenhuma */
+        ctx.setTransform(esc, 0, 0, esc, 0, 0);
+        if (sujo) ctx.clearRect(sujo[0], sujo[1], sujo[2] - sujo[0], sujo[3] - sujo[1]);   /* limpa só onde havia anel */
+        var velho = sujo;
+        sujo = null;
+        var rm;
+        for (i = gotas.length - 1; i >= 0; i--) {
+          g = gotas[i]; g.t += dt;
+          if (g.some) g.m -= dt / 0.4;
+          if (g.m <= 0 || g.t > VIDA + ATRASO * (PESOS.length - 1)) { gotas.splice(i, 1); continue; }
+          rm = 40 + vel * g.t * 1.16;
+          sujo = sujo ? [Math.min(sujo[0], g.x - rm), Math.min(sujo[1], g.y - rm), Math.max(sujo[2], g.x + rm), Math.max(sujo[3], g.y + rm)] : [g.x - rm, g.y - rm, g.x + rm, g.y + rm];
+          if (g.t < 0.4) {                                              /* o ponto onde a gota caiu: um brilho curto */
+            var q = 1 - g.t / 0.4, rr = 5 + 26 * g.t, gr = ctx.createRadialGradient(g.x, g.y, 0, g.x, g.y, rr);
+            gr.addColorStop(0, 'rgba(244,238,222,' + (0.3 * q * q * g.f * g.m).toFixed(3) + ')'); gr.addColorStop(1, 'rgba(244,238,222,0)');
+            ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(g.x, g.y, rr, 0, TAU); ctx.fill();
+          }
+          for (n = (g.f < 0.7 ? 1 : PESOS.length) - 1; n >= 0; n--) anel(g, g.t - n * ATRASO, PESOS[n], n);   /* gota pequena (o focinho da carpa): uma crista só */
+        }
+        var k2;                                                         /* a cópia de cima: apaga o que havia e copia só o pedaço desenhado agora */
+        if (velho) { k2 = caixa(velho); if (k2[2] > 0 && k2[3] > 0) ctx2.clearRect(k2[0], k2[1], k2[2], k2[3]); }
+        if (sujo) { k2 = caixa(sujo); if (k2[2] > 0 && k2[3] > 0) { ctx2.clearRect(k2[0], k2[1], k2[2], k2[3]); ctx2.drawImage(cv, k2[0], k2[1], k2[2], k2[3], k2[0], k2[1], k2[2], k2[3]); } }
+      };
+      return o;
+    })();
+    var tocar = function (x, y, forca) { agua.gota(x, y, forca); acordar(); };
+    var dicaViva = true, dicaOp = -1;
+    var dica = document.createElement('p'); dica.className = 'dica-lago'; dica.setAttribute('aria-hidden', 'true');
+    dica.textContent = 'toque na água';
+    lago.appendChild(dica);
+    if (temVigia) {
+      carpas = [].map.call(lago.querySelectorAll('.carpa'), novaCarpa);
+      vigiar(lago, carpas.concat([agua]));
+      var primeira = true;
+      new IntersectionObserver(function (itens) {
+        if (!itens[0].isIntersecting || !primeira) return;
+        primeira = false;                                              /* uma onda sozinha, para mostrar que a água responde */
+        setTimeout(function () { tocar(lago.clientWidth * 0.5, agua.alto * 0.52, 0.85); }, 450);
+      }, { rootMargin: '0px 0px -34% 0px', threshold: 1 }).observe(dica);
+    }
+    lago.addEventListener('click', function (e) {             /* toque de verdade: rolar a página com o dedo não chama a carpa */
+      if (e.target.closest && e.target.closest('a, button, input, .faixa')) return;
+      dica.classList.add('foi'); dicaViva = false; dica.style.opacity = ''; agua.livre();
+      var L = lago.getBoundingClientRect(), x = e.clientX - L.left, y = e.clientY - L.top;
+      tocar(x, y);
+      var perto = null, menor = 1e9;
+      carpas.forEach(function (c) { var d = Math.abs(c.x - x) + Math.abs(c.y - y); if (c.L && d < menor) { menor = d; perto = c; } });
+      carpas.forEach(function (c) {                              /* só uma carpa vem de cada vez; a outra dá lugar, e sai da frente se o toque foi perto dela */
+        if (c === perto || !c.L) return;
+        c.pressa = 0;
+        if (Math.abs(c.x - x) < c.L * 1.3) {
+          c.alvo = { x: x < c.W * 0.5 ? sorte(c.W * 0.64, c.W - c.L * 0.5) : sorte(c.L * 0.5, c.W * 0.36), y: y < (c.yA + c.yB) / 2 ? c.yB - c.L * 0.1 : c.yA + c.L * 0.1 };
+          c.descanso = 0; c.idade = 0; c.folga = 3; c.foge = 3;
+        }
+      });
+      if (perto) { perto.semGota = (perto.x - x) * (perto.x - x) + (perto.y - y) * (perto.y - y) < perto.L * perto.L * 0.42;   /* tocou em cima dela: a onda do toque já basta */
+        perto.alvo = { x: x, y: Math.max(perto.yA, Math.min(perto.yB - perto.L * 0.06, y)) }; perto.pressa = 1; perto.descanso = 0; perto.idade = 0; }   /* vem até onde a água é livre */
+    }, { passive: true });
+  }
+
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    window.addEventListener('pointermove', function (e) {
+      if (presa || secao.classList.contains('longe')) return;
+      mx = e.clientX / window.innerWidth - 0.5;
+      my = e.clientY / window.innerHeight - 0.5;
+      pedir();
+    }, { passive: true });
+  }
+})();
+</script>
+</body>
+</html>
