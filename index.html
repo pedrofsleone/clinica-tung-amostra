@@ -6,6 +6,7 @@
 <title>Clínica Tung · amostra da página, versão 6</title>
 <meta name="description" content="Acupuntura médica e Acupuntura Tung com o Dr. Nelson Bellotto Junior, médico há 35 anos. Atendimento com hora marcada na Barra da Tijuca. Agende pelo WhatsApp.">
 <meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F4EEDE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +19,7 @@
 @property --giro { syntax: '<angle>'; inherits: false; initial-value: 385deg; }
 
 :root {
+  color-scheme: light dark;   /* telefone em modo escuro: o navegador (Chrome, Samsung Internet) escurece sozinho as páginas que não dizem ter tema escuro, e o creme virava marrom. A página declara que cuida das próprias cores, e as cores são as mesmas nos dois modos */
   /* cores da clínica: papel creme, tinta verde-oliva escura, laranja do logo */
   --papel: #F4EEDE;
   --tinta: #212815;
@@ -35,6 +37,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { overflow-x: hidden; overflow-x: clip; -webkit-text-size-adjust: 100%; }
+input { color-scheme: only light; }   /* o puxador da galeria usa as cores padrão do navegador: fica sempre nas claras */
 body {
   margin: 0;
   overflow-x: hidden; overflow-x: clip;   /* nada pode alargar a página: garças, carpas e galeria passam da borda */
